@@ -13,7 +13,7 @@
   .hero { background-image:linear-gradient(rgba(20,33,61,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(20,33,61,.05) 1px, transparent 1px); background-size:76px 76px; padding-bottom:36px; }
   header { padding:16px 0 12px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; background:#fff; z-index:50; border-bottom:1px solid var(--line); }
   .hcta { display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
-  .hcta .audit-link { font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+  .hcta .audit-link { font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
   .hright { display:flex; align-items:flex-start; gap:12px; }
   .burger { background:#fff; border:1px solid var(--line); border-radius:10px; width:44px; height:44px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; cursor:pointer; flex:none; }
   .burger span { display:block; width:20px; height:2px; background:var(--ink); }
@@ -98,17 +98,18 @@
   <div class="hright">
   <div class="hcta">
   <a class="call" href="https://api.leadconnectorhq.com/widget/booking/XblDbYPmGivmghzxtjNF">Book a call</a>
-  <a class="audit-link" href="free-audit.html">Or start with a free pipeline audit</a>
+  <a class="audit-link" href="free-audit.html">Free pipeline audit</a>
   </div>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
   </div>
 <nav class="menu" id="site-menu">
-  <a href="#funds">Partner funds</a>
-  <a href="#plays">Plays</a>
-  <a href="#events">Events</a>
-  <a href="#accounts">Buyer accounts</a>
-  <a href="partner-mdf-guide.html">MDF guide</a>
+  <a href="https://api.leadconnectorhq.com/widget/booking/XblDbYPmGivmghzxtjNF">Book a call</a>
   <a href="free-audit.html">Free pipeline audit</a>
+  <a href="#plays">Plays</a>
+  <a href="#funds">Partner funds</a>
+  <a href="#accounts">Buyer accounts</a>
+  <a href="#events">Events</a>
+  <a href="partner-mdf-guide.html">MDF guide</a>
   <a href="#who">Who runs it</a>
   <a href="#faq">Questions</a>
   <a href="#contact">Contact</a>
@@ -135,7 +136,7 @@
   <div class="req"><span class="num">04</span><div class="who"><div class="co">First Citizens Bank</div><div class="meta">ServiceNow Developer · Enterprise / United States</div><div class="why"><b>Why now:</b> A bank hiring platform developers directly is scaling an internal team, and banks at this stage pair internal hires with partner capacity for project peaks.</div></div><span class="tag">Live ServiceNow job requisition</span></div>
   <div class="req"><span class="num">05</span><div class="who"><div class="co">NiSource</div><div class="meta">Senior ServiceNow Engineer · Enterprise / United States</div><div class="why"><b>Why now:</b> A senior engineer seat at $113,500–$170,300 plus bonus, scoped to technical leadership and knowledge transfer — a regulated utility buying platform depth it is still building internally.</div></div><span class="tag">Live ServiceNow job requisition</span></div>
 </div>
-<p class="reqnote">Refreshed every morning from public job boards · Last updated Nov 29, 2026. A live platform requisition means budget, headcount, and a platform that has to grow — the accounts your AEs are already watching. Your named list is built the same way, matched to their territories.</p>
+<p class="reqnote">A live platform requisition means budget, headcount, and a platform that has to grow — the accounts your AEs are already watching. Your named list is built the same way, matched to their territories.</p>
 
 <section>
   <div class="short-answer">
@@ -153,6 +154,22 @@
     <div class="stat"><div class="big">1,000+</div><div class="lbl">Existing partners moving into the redesigned Build Program by March 2026</div></div>
     <div class="stat"><div class="big">5</div><div class="lbl">End-customer accounts with a live ServiceNow platform requisition on today's list</div></div>
   </div>
+</section>
+
+<section id="plays">
+  <div class="eyebrow">Plays</div>
+  <h2>The program. Stage by stage, fund-eligible where possible.</h2>
+  <p>Every engagement runs the same plays in the same order. Each is labeled by funnel stage and, where it applies, fund eligibility under the January 2026 program as described on this page. Eligibility is confirmed in writing before any spend, because each proposal is decided on its own merits.</p>
+  <ol class="steps">
+    <li><b>Signal-led account list and alliance overlay</b><span class="ptag">No funnel yet</span>Accounts pulled from live ServiceNow requisitions, instance footprint and leadership changes, then mapped against your ServiceNow account executives' territories so both sides agree on the targets.</li>
+    <li><b>Practice narrative and proof library</b><span class="ptag">No funnel yet</span>The problem you have solved more often than anyone else, written as one sentence nobody else can copy, with three proof points per workflow. Everything downstream reuses this.</li>
+    <li><b>Practitioner content and AI search presence</b><span class="ptag">Top of funnel</span>Workflow teardown articles and comparison pages written from delivery experience, so buyers researching ITSM, HRSD or Now Assist find your practice — and so do the AI assistants they ask.</li>
+    <li><b>Co-hosted executive webinar</b><span class="ptag">Top of funnel</span><span class="ptag">Often fund-eligible</span>A 45-minute session with a ServiceNow specialist and one of your customers, promoted only to the named account list and judged on account coverage, not raw registrations.</li>
+    <li><b>Account-based outreach by named architects</b><span class="ptag">Middle of funnel</span><span class="ptag">Often fund-eligible</span>Multi-threaded email, LinkedIn and calling to the buying group at each target account. The first line is written by a practitioner, and replies are handled by a person. The program is run remotely, so your team steps in only when a conversation is real.</li>
+    <li><b>Invite-only roundtable in a target city</b><span class="ptag">Middle of funnel</span><span class="ptag">Often fund-eligible</span>Twelve to fifteen senior buyers from target accounts around one operational problem, hosted with the ServiceNow field team. Your team hosts in the room. CoSell Works builds the invite list and fills the seats remotely.</li>
+    <li><b>Qualified meeting setting and briefing</b><span class="ptag">Bottom of funnel</span>Confirmed meetings with a written brief for the practice lead: account context, the signal, the stakeholders, and the likely first engagement. No-shows are rebooked, not counted.</li>
+    <li><b>Deal registration and co-sell handoff</b><span class="ptag">Bottom of funnel</span>Every sourced opportunity registered, the ServiceNow account executive briefed, and pipeline reported by account, so the next MDF request writes itself.</li>
+  </ol>
 </section>
 
 <section id="funds">
@@ -175,32 +192,6 @@
     <li><b>Run it with evidence capture built in</b>Tag every touch with campaign IDs, and keep attendee lists, screenshots, sent-email logs, invoices and the co-branding approvals. Capturing proof during delivery is far cheaper than reconstructing it at claim time.</li>
     <li><b>Submit the claim with a results summary</b>File invoices and proof of execution inside the claim window, and attach a one-page outcome report: meetings held, opportunities registered, pipeline by account. Partners who report outcomes, not just receipts, get funded again.</li>
     <li><b>Register deals and close the loop</b>Register sourced opportunities in the partner portal so they count toward incentives and tier metrics, then use the results to size the next period's request and a separate Strategic Investment Fund ask.</li>
-  </ol>
-</section>
-
-<section id="plays">
-  <div class="eyebrow">Plays</div>
-  <h2>The program. Stage by stage, fund-eligible where possible.</h2>
-  <p>Every engagement runs the same plays in the same order. Each is labeled by funnel stage and, where it applies, fund eligibility under the January 2026 program as described on this page. Eligibility is confirmed in writing before any spend, because each proposal is decided on its own merits.</p>
-  <ol class="steps">
-    <li><b>Signal-led account list and alliance overlay</b><span class="ptag">No funnel yet</span>Accounts pulled from live ServiceNow requisitions, instance footprint and leadership changes, then mapped against your ServiceNow account executives' territories so both sides agree on the targets.</li>
-    <li><b>Practice narrative and proof library</b><span class="ptag">No funnel yet</span>The problem you have solved more often than anyone else, written as one sentence nobody else can copy, with three proof points per workflow. Everything downstream reuses this.</li>
-    <li><b>Practitioner content and AI search presence</b><span class="ptag">Top of funnel</span>Workflow teardown articles and comparison pages written from delivery experience, so buyers researching ITSM, HRSD or Now Assist find your practice — and so do the AI assistants they ask.</li>
-    <li><b>Co-hosted executive webinar</b><span class="ptag">Top of funnel</span><span class="ptag">Often fund-eligible</span>A 45-minute session with a ServiceNow specialist and one of your customers, promoted only to the named account list and judged on account coverage, not raw registrations.</li>
-    <li><b>Account-based outreach by named architects</b><span class="ptag">Middle of funnel</span><span class="ptag">Often fund-eligible</span>Multi-threaded email, LinkedIn and calling to the buying group at each target account. The first line is written by a practitioner, and replies are handled by a person. The program is run remotely, so your team steps in only when a conversation is real.</li>
-    <li><b>Invite-only roundtable in a target city</b><span class="ptag">Middle of funnel</span><span class="ptag">Often fund-eligible</span>Twelve to fifteen senior buyers from target accounts around one operational problem, hosted with the ServiceNow field team. Your team hosts in the room. CoSell Works builds the invite list and fills the seats remotely.</li>
-    <li><b>Qualified meeting setting and briefing</b><span class="ptag">Bottom of funnel</span>Confirmed meetings with a written brief for the practice lead: account context, the signal, the stakeholders, and the likely first engagement. No-shows are rebooked, not counted.</li>
-    <li><b>Deal registration and co-sell handoff</b><span class="ptag">Bottom of funnel</span>Every sourced opportunity registered, the ServiceNow account executive briefed, and pipeline reported by account, so the next MDF request writes itself.</li>
-  </ol>
-</section>
-
-<section id="events">
-  <h2>Events worth planning a program around</h2>
-  <p>A sponsorship is the easiest event spend to get approved and the weakest return on this page. The play that works is meetings with named accounts, booked before the event and followed up inside a week. CoSell Works runs that pipeline work remotely, for the client: the named-account list, the outreach that books the meetings, the one-page briefs, and the follow-up. Your team attends. The meetings are already booked when they get there. These are the dates a ServiceNow practice plans around.</p>
-  <ol class="steps">
-    <li><b>World Forum Paris — Dec 2, 2026</b>The last World Forum of 2026, at Paris Expo Porte de Versailles. The regional forums are one-day and free to attend, and they put a region's buyers in one room. Whichever one your team attends, the meeting program around it is built and run remotely. The 2027 city list is where next year's event plays get planned.</li>
-    <li><b>Partner Kickoff — January</b>Where the year's program changes land. The January 2026 kickoff is where the current MDF terms were announced. A proposal drafted in January is ready when the year's allocations open.</li>
-    <li><b>Knowledge 2027 — May 5–7, 2027, Las Vegas</b>The ecosystem's biggest room, marking 20 years of Knowledge. The partner play is not a booth. It is a funded program, run remotely by CoSell Works, timed so your team's meetings in Las Vegas are booked before they land and the results report goes out while the conversations are still warm. Your consultants do the handshaking. We do everything around it.</li>
   </ol>
 </section>
 
@@ -228,6 +219,45 @@
   </div>
 </section>
 
+<section id="events">
+  <h2>Events worth planning a program around</h2>
+  <p>A sponsorship is the easiest event spend to get approved and the weakest return on this page. The play that works is meetings with named accounts, booked before the event and followed up inside a week. CoSell Works runs that pipeline work remotely, for the client: the named-account list, the outreach that books the meetings, the one-page briefs, and the follow-up. Your team attends. The meetings are already booked when they get there. These are the dates a ServiceNow practice plans around.</p>
+  <ol class="steps">
+    <li><b>World Forum Paris — Dec 2, 2026</b>The last World Forum of 2026, at Paris Expo Porte de Versailles. The regional forums are one-day and free to attend, and they put a region's buyers in one room. Whichever one your team attends, the meeting program around it is built and run remotely. The 2027 city list is where next year's event plays get planned.</li>
+    <li><b>Partner Kickoff — January</b>Where the year's program changes land. The January 2026 kickoff is where the current MDF terms were announced. A proposal drafted in January is ready when the year's allocations open.</li>
+    <li><b>Knowledge 2027 — May 5–7, 2027, Las Vegas</b>The ecosystem's biggest room, marking 20 years of Knowledge. The partner play is not a booth. It is a funded program, run remotely by CoSell Works, timed so your team's meetings in Las Vegas are booked before they land and the results report goes out while the conversations are still warm. Your consultants do the handshaking. We do everything around it.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>A 90-day plan for a ServiceNow practice</h2>
+  <p>Days 1 to 30 are for the list, the narrative and the proposal. Days 31 to 60 are for the first funded activities: account-based outreach and one co-hosted webinar. Days 61 to 90 are for meetings, deal registration, the claim, and the results report that sizes the next request. None of this requires a large marketing team. It does require someone who owns the program end to end, which is exactly the gap an outside program manager fills.</p>
+  <p>Measure the program on cost per qualified meeting and sourced pipeline per account, tracked across the full fund period rather than campaign by campaign. A single webinar judged on its own will always look expensive. The same webinar judged as one touch inside a named account program, alongside outreach and content, shows its real contribution, and gives your partner manager a clean story to support the next allocation.</p>
+  <ul>
+    <li><b>Week 2:</b> account list of 50 to 200 agreed with your ServiceNow account team.</li>
+    <li><b>Week 4:</b> MDF proposal submitted with line items and pipeline targets.</li>
+    <li><b>Week 6:</b> outreach live, webinar promoted to named accounts only.</li>
+    <li><b>Week 10:</b> meetings held, opportunities registered in the partner portal.</li>
+    <li><b>Week 12:</b> claim filed with proof of execution and a one-page outcome report.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Work with us</h2>
+  <div class="cards" style="grid-template-columns:1fr;max-width:560px">
+    <div class="card">
+      <h3>Done for you</h3>
+      <p>A six-week pilot: positioning, proof pack, fund proposal, co-sell and outreach, run for you. Then a monthly retainer that keeps the AE standing and the program running. One or two partners at a time.</p>
+    </div>
+  </div>
+  <p>Capacity is deliberately small. Every program is run personally, in a bounded number of hours each week, so engagements stay limited to one or two partners at a time. When those spots are taken, the next pilot starts with the following fund cycle.</p>
+</section>
+
+<section id="who">
+  <h2>Who runs it</h2>
+  <p>CoSell Works is run by Danny Gleason: seven years delivering ServiceNow, Certified System Administrator and Certified Application Developer, with a specialty in IRM and SecOps. The work is practitioner-to-practitioner. Buyers meet the person who built the program, and your consultants appear early, because buyers want to meet the people who will do the work.</p>
+</section>
+
 <section>
   <h2>How to claim ServiceNow market development funds without wasting them</h2>
   <p>The January 2026 changes gave partners two funding routes worth planning around. The Market Development Fund now includes new opportunities with 100% reimbursement for select activities. The Strategic Investment Fund is separate, aimed at specific high-impact customer opportunities. They are two different asks. MDF funds a repeatable demand program across a segment. SIF backs a named pursuit where extra investment changes the odds of winning.</p>
@@ -248,37 +278,6 @@
   <p>ServiceNow buying groups are wide. An HRSD deal involves HR operations, IT, the platform owner and procurement. A CSM deal can sit with a service leader who has never spoken to your practice. Sequencing one persona and hoping they carry the message internally is why so many partner campaigns report opens and no meetings.</p>
   <p>We work signal first. A live ServiceNow requisition that has stayed open for weeks tells you there is a deployment, an owner and a backlog. An acquisition tells you there will be instances to consolidate. A new CIO tells you the platform roadmap is about to be rewritten. When two or more of those signals agree, an account goes on the list. And your ServiceNow account team's view of renewals and stalled implementations is the best signal of all. Most partners never ask for it systematically.</p>
   <p>Then the human work begins. A practitioner reviews each account before anything sends and writes the first line. Replies go to a person, not a shared inbox. Your delivery consultants appear early, because buyers want to meet the people who will do the work, and ServiceNow practitioners carry more credibility with a platform owner than any salesperson.</p>
-</section>
-
-<section>
-  <h2>A 90-day plan for a ServiceNow practice</h2>
-  <p>Days 1 to 30 are for the list, the narrative and the proposal. Days 31 to 60 are for the first funded activities: account-based outreach and one co-hosted webinar. Days 61 to 90 are for meetings, deal registration, the claim, and the results report that sizes the next request. None of this requires a large marketing team. It does require someone who owns the program end to end, which is exactly the gap an outside program manager fills.</p>
-  <p>Measure the program on cost per qualified meeting and sourced pipeline per account, tracked across the full fund period rather than campaign by campaign. A single webinar judged on its own will always look expensive. The same webinar judged as one touch inside a named account program, alongside outreach and content, shows its real contribution, and gives your partner manager a clean story to support the next allocation.</p>
-  <ul>
-    <li><b>Week 2:</b> account list of 50 to 200 agreed with your ServiceNow account team.</li>
-    <li><b>Week 4:</b> MDF proposal submitted with line items and pipeline targets.</li>
-    <li><b>Week 6:</b> outreach live, webinar promoted to named accounts only.</li>
-    <li><b>Week 10:</b> meetings held, opportunities registered in the partner portal.</li>
-    <li><b>Week 12:</b> claim filed with proof of execution and a one-page outcome report.</li>
-  </ul>
-</section>
-
-
-
-<section>
-  <h2>Work with us</h2>
-  <div class="cards" style="grid-template-columns:1fr;max-width:560px">
-    <div class="card">
-      <h3>Done for you</h3>
-      <p>A six-week pilot: positioning, proof pack, fund proposal, co-sell and outreach, run for you. Then a monthly retainer that keeps the AE standing and the program running. One or two partners at a time.</p>
-    </div>
-  </div>
-  <p>Capacity is deliberately small. Every program is run personally, in a bounded number of hours each week, so engagements stay limited to one or two partners at a time. When those spots are taken, the next pilot starts with the following fund cycle.</p>
-</section>
-
-<section id="who">
-  <h2>Who runs it</h2>
-  <p>CoSell Works is run by Danny Gleason: seven years delivering ServiceNow, Certified System Administrator and Certified Application Developer, with a specialty in IRM and SecOps. The work is practitioner-to-practitioner. Buyers meet the person who built the program, and your consultants appear early, because buyers want to meet the people who will do the work.</p>
 </section>
 
 <section class="faq" id="faq">
