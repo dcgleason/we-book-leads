@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free ServiceNow Pipeline Audit — CoSell Works</title>
+<meta name="description" content="Pipeline for commercial ServiceNow partners: AE co-sell positioning, a signal-led account list, and MDF-funded demand programs, run by a ServiceNow practitioner.">
+<style>
+  :root { --ink:#14213d; --muted:#5a6472; --accent:#0b6e4f; --line:#e3e6ea; --bg:#ffffff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
+  .hero { background-image:linear-gradient(rgba(20,33,61,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(20,33,61,.05) 1px, transparent 1px); background-size:76px 76px; padding-bottom:36px; }
+  header { padding:28px 0 8px; display:flex; justify-content:space-between; align-items:center; }
+  .brand { font-family: Helvetica, Arial, sans-serif; font-weight:700; font-size:20px; letter-spacing:-0.02em; }
+  .brand span { color:var(--accent); }
+  header a.call { font-family: Helvetica, Arial, sans-serif; font-size:15px; font-weight:600; color:#fff; background:var(--accent); text-decoration:none; padding:11px 20px; border-radius:999px; }
+  .eyebrow { font-family: ui-monospace, 'Courier New', monospace; font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin:52px 0 18px; }
+  .eyebrow::before { content:""; display:inline-block; width:8px; height:8px; background:var(--accent); margin-right:10px; }
+  h1 { font-family: Helvetica, Arial, sans-serif; font-size:56px; line-height:1.03; font-weight:800; letter-spacing:-0.03em; }
+  h1 .fade { color:#9aa5b1; }
+  .sub { font-family: Helvetica, Arial, sans-serif; font-size:19px; line-height:1.55; color:#2c3644; margin-top:22px; max-width:640px; }
+  .cta-row { margin:30px 0 8px; }
+  a.btn { display:inline-block; font-family: Helvetica, Arial, sans-serif; font-size:16px; background:var(--accent); color:#fff; text-decoration:none; padding:14px 26px; border-radius:6px; }
+  .under { font-size:14px; color:var(--muted); margin-top:12px; font-family: Helvetica, Arial, sans-serif; }
+  section { padding:40px 0 8px; border-top:1px solid var(--line); margin-top:40px; }
+  h2 { font-size:26px; line-height:1.25; margin-bottom:14px; }
+  p { font-size:17px; margin-bottom:14px; }
+  .reqcard { border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:36px; background:#fff; }
+  .reqcard-head { display:flex; justify-content:space-between; align-items:center; gap:12px; background:#f6f8f7; border-bottom:1px solid var(--line); padding:12px 18px; font-family:ui-monospace, 'Courier New', monospace; font-size:13.5px; color:var(--muted); }
+  .reqcard-head .dots { color:#c3cad2; letter-spacing:2px; }
+  .reqcard-head .rows { white-space:nowrap; }
+  .req { display:flex; align-items:center; gap:14px; padding:16px 18px; border-bottom:1px dashed var(--line); }
+  .req:last-child { border-bottom:none; }
+  .req .num { font-family:ui-monospace, 'Courier New', monospace; font-size:12.5px; font-weight:700; color:var(--muted); background:#eef1f4; border-radius:6px; padding:4px 8px; }
+  .req .who { flex:1; min-width:0; }
+  .req .co { font-family:Helvetica, Arial, sans-serif; font-size:16.5px; font-weight:600; color:var(--ink); }
+  .req .meta { font-family:Helvetica, Arial, sans-serif; font-size:13.5px; color:var(--muted); }
+  .req .tag { font-family:ui-monospace, 'Courier New', monospace; font-size:12px; color:var(--accent); background:#e7f2ed; border-radius:6px; padding:5px 9px; white-space:nowrap; }
+  .req .why { font-size:13.5px; color:#2c3644; margin-top:5px; line-height:1.5; }
+  .req .why b { color:var(--ink); }
+  .reqnote { font-size:13.5px; color:var(--muted); font-family:Helvetica, Arial, sans-serif; margin-top:12px; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:28px; }
+  .stat .big { font-family:Helvetica, Arial, sans-serif; font-size:34px; font-weight:800; letter-spacing:-0.02em; color:var(--ink); line-height:1.1; }
+  .stat .lbl { font-size:14.5px; color:#2c3644; margin-top:5px; line-height:1.45; }
+  table.funds { width:100%; border-collapse:collapse; font-size:15.5px; margin-top:8px; }
+  table.funds th { text-align:left; font-family:ui-monospace, 'Courier New', monospace; font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); padding:10px 14px 10px 0; border-bottom:1px solid var(--line); }
+  table.funds td { padding:13px 14px 13px 0; border-bottom:1px solid var(--line); vertical-align:top; color:#2c3644; }
+  table.funds td:first-child { font-family:Helvetica, Arial, sans-serif; font-weight:700; font-size:15px; color:var(--ink); }
+  .short-answer { background:#f6f8f7; border:1px solid var(--line); border-radius:8px; padding:22px 24px; }
+  .short-answer p { margin-bottom:0; }
+  ol.steps { list-style:none; counter-reset:step; }
+  ol.steps li { counter-increment:step; padding:14px 0 14px 52px; position:relative; border-bottom:1px solid var(--line); font-size:17px; }
+  ol.steps li:last-child { border-bottom:none; }
+  section ul { margin:12px 0 4px 22px; }
+  section ul li { margin-bottom:9px; }
+  .tblwrap { overflow-x:auto; margin-top:20px; }
+  table.accts { width:100%; border-collapse:collapse; font-size:15px; min-width:660px; }
+  table.accts th { text-align:left; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); padding:8px 10px; border-bottom:2px solid var(--line); }
+  table.accts td { padding:10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .ptag { display:inline-block; font-family:Helvetica,Arial,sans-serif; font-size:11.5px; font-weight:600; color:var(--accent); background:#e7f3ee; border-radius:999px; padding:2px 10px; margin-left:8px; vertical-align:middle; white-space:nowrap; }
+  ol.steps li::before { content:counter(step, decimal-leading-zero); position:absolute; left:0; top:14px; font-family: Helvetica, Arial, sans-serif; font-weight:700; color:var(--accent); font-size:15px; }
+  ol.steps b { display:block; font-size:17px; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .card { border:1px solid var(--line); border-radius:8px; padding:20px; }
+  .card h3 { font-size:19px; margin-bottom:8px; }
+  .card p { font-size:15.5px; color:#2c3644; margin-bottom:0; }
+  .faq h3 { font-size:18px; margin:20px 0 6px; }
+  .faq p { font-size:16px; color:#2c3644; }
+  form.lead { display:grid; gap:12px; max-width:560px; margin-top:6px; }
+  form.lead label { font-family: Helvetica, Arial, sans-serif; font-size:14px; font-weight:600; color:var(--muted); }
+  form.lead input, form.lead textarea { width:100%; margin-top:5px; padding:12px 14px; border:1px solid var(--line); border-radius:6px; background:#fff; font:inherit; font-size:16px; color:var(--ink); }
+  form.lead textarea { min-height:110px; resize:vertical; }
+  form.lead button { font-family: Helvetica, Arial, sans-serif; font-size:16px; background:var(--accent); color:#fff; border:none; padding:14px 26px; border-radius:6px; cursor:pointer; justify-self:start; }
+  footer { border-top:1px solid var(--line); margin-top:48px; padding:24px 0 40px; font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--muted); }
+  @media (max-width:640px){ h1{font-size:36px;} .cards{grid-template-columns:1fr;} .stats{grid-template-columns:1fr 1fr;} .req{flex-wrap:wrap;} .req .who{flex:1 1 calc(100% - 58px);} .req .tag{margin-left:58px; white-space:normal;} .reqcard-head{flex-wrap:wrap; gap:4px;} }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"CoSell Works","description":"Pipeline for commercial ServiceNow partners: AE co-sell positioning, signal-led account lists, and MDF-funded demand programs.","url":"https://webookleads.com/","founder":{"@type":"Person","name":"Danny Gleason"},"areaServed":"United States","address":{"@type":"PostalAddress","addressLocality":"Reston","addressRegion":"VA","addressCountry":"US"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><a href="index.html" style="color:inherit;text-decoration:none">CoSell Works</a></div>
+  <a class="call" href="https://api.leadconnectorhq.com/widget/booking/XblDbYPmGivmghzxtjNF">Book the free audit</a>
+</header>
+
+<section style="border-top:none">
+  <div class="eyebrow">Free · 15-minute working session + written summary</div>
+  <h1>Where your ServiceNow pipeline is leaking. Stage by stage.</h1>
+  <p class="sub">Book 15 minutes. A ServiceNow practitioner maps your practice's pipeline against your revenue target — your accounts, your fund position, and the moves with the biggest impact — whether or not you work with us.</p>
+</section>
+
+<div class="reqcard">
+  <div class="reqcard-head"><span><span class="dots">● ● ●</span>&nbsp;&nbsp;What an audit looks like</span><span class="rows">Illustrative</span></div>
+  <div class="req"><span class="num">01</span><div class="who"><div class="co">MDF position</div><div class="meta">Eligible funds never claimed</div></div><span class="tag">Fix first</span></div>
+  <div class="req"><span class="num">02</span><div class="who"><div class="co">Account list</div><div class="meta">Referral-led, no signal criteria</div></div><span class="tag">Fix first</span></div>
+  <div class="req"><span class="num">03</span><div class="who"><div class="co">AE co-sell</div><div class="meta">Ad hoc, no territory overlay</div></div><span class="tag">Tune</span></div>
+  <div class="req"><span class="num">04</span><div class="who"><div class="co">Practitioner content</div><div class="meta">Thin — buyers research without finding you</div></div><span class="tag">Tune</span></div>
+  <div class="req"><span class="num">05</span><div class="who"><div class="co">Meeting conversion</div><div class="meta">Conversations turn into meetings at a healthy rate</div></div><span class="tag">Keep</span></div>
+</div>
+
+<section>
+  <h2>Book your free audit</h2>
+  <ul>
+    <li>A practitioner, not an SDR</li>
+    <li>Your pipeline math on the call, written summary after</li>
+    <li>Run remotely — the call is on your calendar invite</li>
+  </ul>
+  <div class="cta-row"><a class="btn" href="https://api.leadconnectorhq.com/widget/booking/XblDbYPmGivmghzxtjNF">Book the free audit</a></div>
+  <p>Prefer to write first? Use the <a href="index.html">contact form on the homepage</a>.</p>
+</section>
+
+<section>
+  <div class="eyebrow">Come prepared</div>
+  <h2>What we will ask. So the 15 minutes count.</h2>
+  <h3>Your practice</h3>
+  <ul>
+    <li>Partner tier — Registered, Select, Premier or Elite</li>
+    <li>Practice areas — ITSM, HRSD, CSM, Now Assist, or others</li>
+    <li>Average deal size, first-year value: under $50K · $50K to $150K · $150K to $500K · $500K and above</li>
+    <li>Practice revenue target for the next 12 to 24 months</li>
+  </ul>
+  <h3>Your accounts</h3>
+  <ul>
+    <li>Target company size and geographies</li>
+    <li>Who buys — platform owner, CIO, CHRO, service leader</li>
+    <li>Who signs, and who can block it</li>
+  </ul>
+  <h3>Your pipeline today</h3>
+  <ul>
+    <li>Where deals come from now — referrals, ServiceNow account executives, events, outbound, partners, none yet</li>
+    <li>MDF — claimed before, never claimed, or not sure what you are entitled to</li>
+    <li>Monthly marketing budget, if any</li>
+  </ul>
+  <h3>What you want</h3>
+  <ul>
+    <li>Qualified meetings with named accounts</li>
+    <li>A funded program your partner manager will approve</li>
+    <li>An AE co-sell motion that repeats</li>
+    <li>A 90-day plan your own team can run</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">What you get</div>
+  <h2>A diagnosis, not a pitch. Yours to keep either way.</h2>
+  <ol class="steps">
+    <li><b>Your pipeline math</b>Your revenue target worked back to pipeline, opportunities and qualified meetings per month, using your deal size and win rate.</li>
+    <li><b>Your MDF position</b>Your tier, what is claimable this period, and what a fundable proposal needs that yours may be missing.</li>
+    <li><b>Stage-by-stage diagnosis</b>Where the pipeline leaks: account list, proof, content, outreach, meetings, or the co-sell handoff.</li>
+    <li><b>Account universe sizing</b>How many accounts match your targets, and which hiring and platform signals to work first.</li>
+    <li><b>A 90-day plan</b>The two or three moves with the largest pipeline impact, in order, whether or not you work with us.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="eyebrow">Questions</div>
+  <h2>Before you book</h2>
+  <div class="faq">
+    <p><b>What do I get from the free audit?</b><br>A 15-minute working session with a practitioner, followed by a written summary: your pipeline math from revenue target back to monthly meetings, your MDF position, a stage-by-stage diagnosis, and the two or three moves with the largest pipeline impact for your practice.</p>
+    <p><b>Is the audit really free?</b><br>Yes. No charge and no obligation. The audit shows whether a program would work for you, and often the recommendation is something your team can run without us.</p>
+    <p><b>Why do you ask about deal size and MDF?</b><br>Because the right plan depends on them. A $50K deal and a $500K deal need different motions, and a fundable program is built differently from a self-funded one. Everything you share stays confidential.</p>
+    <p><b>How do I prepare?</b><br>Have your partner tier, your practice revenue target, your average deal size, where deals come from today, and whether you have ever claimed MDF. The questions on this page are the ones we will walk through.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Start with the audit.</h2>
+  <p>Fifteen minutes, a written summary, and a plan you keep either way.</p>
+  <div class="cta-row"><a class="btn" href="https://api.leadconnectorhq.com/widget/booking/XblDbYPmGivmghzxtjNF">Book the free audit</a></div>
+  <p><a href="index.html">← Back to CoSell Works</a></p>
+</section>
+</div>
+</body>
+</html>
