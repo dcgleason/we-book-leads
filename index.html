@@ -36,6 +36,11 @@
   .card p { font-size:15.5px; color:#2c3644; margin-bottom:0; }
   .faq h3 { font-size:18px; margin:20px 0 6px; }
   .faq p { font-size:16px; color:#2c3644; }
+  form.lead { display:grid; gap:12px; max-width:560px; margin-top:6px; }
+  form.lead label { font-family: Helvetica, Arial, sans-serif; font-size:14px; font-weight:600; color:var(--muted); }
+  form.lead input, form.lead textarea { width:100%; margin-top:5px; padding:12px 14px; border:1px solid var(--line); border-radius:6px; background:#fff; font:inherit; font-size:16px; color:var(--ink); }
+  form.lead textarea { min-height:110px; resize:vertical; }
+  form.lead button { font-family: Helvetica, Arial, sans-serif; font-size:16px; background:var(--accent); color:#fff; border:none; padding:14px 26px; border-radius:6px; cursor:pointer; justify-self:start; }
   footer { border-top:1px solid var(--line); margin-top:48px; padding:24px 0 40px; font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--muted); }
   @media (max-width:640px){ h1{font-size:31px;} .cards{grid-template-columns:1fr;} }
 </style>
@@ -103,6 +108,21 @@
   <p>No. Commercial partners and ISVs only.</p>
   <h3>Who takes the meetings?</h3>
   <p>Your people. Meetings are booked on your practice lead's calendar and briefed the night before.</p>
+</section>
+
+<section>
+  <h2>Prefer to write first?</h2>
+  <p>Send a note and it comes straight to me. A few lines on your practice and where pipeline is stuck is plenty.</p>
+  <form class="lead" action="https://formsubmit.co/danny.c.gleason@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="CoSell Works — new inquiry from the site">
+    <input type="hidden" name="_next" value="https://cosellworks.com/">
+    <input type="text" name="_honey" style="display:none">
+    <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Company<input type="text" name="company" required autocomplete="organization"></label>
+    <label>Work email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Where is pipeline stuck?<textarea name="message" required></textarea></label>
+    <button type="submit">Send</button>
+  </form>
 </section>
 
 <section>
