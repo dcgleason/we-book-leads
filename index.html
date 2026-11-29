@@ -54,6 +54,10 @@
   ol.steps li:last-child { border-bottom:none; }
   section ul { margin:12px 0 4px 22px; }
   section ul li { margin-bottom:9px; }
+  .tblwrap { overflow-x:auto; margin-top:20px; }
+  table.accts { width:100%; border-collapse:collapse; font-size:15px; min-width:660px; }
+  table.accts th { text-align:left; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); padding:8px 10px; border-bottom:2px solid var(--line); }
+  table.accts td { padding:10px; border-bottom:1px solid var(--line); vertical-align:top; }
   ol.steps li::before { content:counter(step, decimal-leading-zero); position:absolute; left:0; top:14px; font-family: Helvetica, Arial, sans-serif; font-weight:700; color:var(--accent); font-size:15px; }
   ol.steps b { display:block; font-size:17px; }
   .cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
@@ -102,6 +106,20 @@
 <section>
   <h2>Top ServiceNow buyer accounts. Hiring for the platform right now.</h2>
   <p>Built every morning from live job postings with ServiceNow-specific titles such as ServiceNow Architect and ServiceNow Developer. Consulting, systems design and staffing firms are excluded, so the list holds buyers, not competitors. Geography is the United States. Company, requisition and segment are verified against the posting itself. The why-reach-out line is our analysis.</p>
+  <div class="tblwrap"><table class="accts">
+    <tr><th>Company</th><th>Domain</th><th>Requisition</th><th>Headcount</th><th>Why reach out</th></tr>
+    <tr><td>Caterpillar</td><td>caterpillar.com</td><td>ServiceNow Administrator</td><td>10,001+</td><td>A dedicated admin hire at a $112K–$183K band means the instance outgrew part-time ownership.</td></tr>
+    <tr><td>Black &amp; Veatch</td><td>bv.com</td><td>ServiceNow Platform Architect &amp; Engineering Lead</td><td>5,001–10,000</td><td>Architect-and-lead-level recruiting signals a build-out, and build-outs bring in partners.</td></tr>
+    <tr><td>RSM US</td><td>rsmus.com</td><td>ServiceNow Administrator</td><td>10,001+</td><td>The role is scoped to their government contracting practice, where compliance-heavy workflows are the growth edge.</td></tr>
+    <tr><td>First Citizens Bank</td><td>firstcitizens.com</td><td>ServiceNow Developer</td><td>10,001+</td><td>A bank hiring platform developers directly is scaling an internal team, and internal teams pair with partner capacity at peaks.</td></tr>
+    <tr><td>State Street</td><td>statestreet.com</td><td>ServiceNow Developer (AVP)</td><td>10,001+</td><td>An AVP-level developer hire inside a global custody bank means platform work is funded at program level, not project level.</td></tr>
+    <tr><td>UnitedHealth Group</td><td>unitedhealthgroup.com</td><td>ServiceNow Engineer</td><td>10,001+</td><td>Optum is modernizing enterprise service management on the platform, at a scale no internal team absorbs alone.</td></tr>
+    <tr><td>Main Line Health</td><td>mainlinehealth.org</td><td>IT ServiceNow Developer (HR)</td><td>10,001+</td><td>An HR-focused developer role means HRSD is the active front, and employee-service rollouts need delivery partners.</td></tr>
+    <tr><td>Emory Healthcare</td><td>emoryhealthcare.org</td><td>ServiceNow Platform Administrator</td><td>10,001+</td><td>A net-new platform role. The posting says these duties were spread across the existing team until now.</td></tr>
+    <tr><td>Mueller Water Products</td><td>muellerwaterproducts.com</td><td>IT ServiceNow Administrator / Developer</td><td>1,001–5,000</td><td>A first dedicated platform hire at headquarters, owning ITSM, ITOM and ITAM. A platform moving from managed to owned.</td></tr>
+    <tr><td>MasterControl</td><td>mastercontrol.com</td><td>ServiceNow Platform Architect</td><td>501–1,000</td><td>A regulated-industry software firm paying $150K–$180K for a platform architect is buying senior judgment it cannot grow internally.</td></tr>
+  </table></div>
+  <p style="margin-top:12px">A subset of this week's list.</p>
   <div class="cta" style="margin-top:26px">
     <h2 style="margin-top:0">Get the full ServiceNow account list</h2>
     <p>Book 20 minutes. We walk you through the accounts, the buying-group roles and the signal behind each one, then send the list.</p>
@@ -174,6 +192,7 @@
     <li>Offer the reporting cadence before anyone asks for it.</li>
     <li>Ask about SIF separately, for your two or three largest named pursuits.</li>
   </ul>
+  <p><a href="/partner-mdf-guide.html"><b>Read the full guide:</b> how to fund ServiceNow pipeline with partner MDF</a></p>
 </section>
 
 <section>
