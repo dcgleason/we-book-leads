@@ -38,6 +38,15 @@
   .req .meta { font-family:Helvetica, Arial, sans-serif; font-size:13.5px; color:var(--muted); }
   .req .tag { font-family:ui-monospace, 'Courier New', monospace; font-size:12px; color:var(--accent); background:#e7f2ed; border-radius:6px; padding:5px 9px; white-space:nowrap; }
   .reqnote { font-size:13.5px; color:var(--muted); font-family:Helvetica, Arial, sans-serif; margin-top:12px; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:28px; }
+  .stat .big { font-family:Helvetica, Arial, sans-serif; font-size:34px; font-weight:800; letter-spacing:-0.02em; color:var(--ink); line-height:1.1; }
+  .stat .lbl { font-size:14.5px; color:#2c3644; margin-top:5px; line-height:1.45; }
+  .stat .src { font-family:ui-monospace, 'Courier New', monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); margin-top:6px; }
+  table.funds { width:100%; border-collapse:collapse; font-size:15.5px; margin-top:8px; }
+  table.funds th { text-align:left; font-family:ui-monospace, 'Courier New', monospace; font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); padding:10px 14px 10px 0; border-bottom:1px solid var(--line); }
+  table.funds td { padding:13px 14px 13px 0; border-bottom:1px solid var(--line); vertical-align:top; color:#2c3644; }
+  table.funds td:first-child { font-family:Helvetica, Arial, sans-serif; font-weight:700; font-size:15px; color:var(--ink); }
+  table.funds td.src { font-family:ui-monospace, 'Courier New', monospace; font-size:12px; color:var(--muted); white-space:nowrap; }
   .short-answer { background:#f6f8f7; border:1px solid var(--line); border-radius:8px; padding:22px 24px; }
   .short-answer p { margin-bottom:0; }
   ol.steps { list-style:none; counter-reset:step; }
@@ -57,7 +66,7 @@
   form.lead textarea { min-height:110px; resize:vertical; }
   form.lead button { font-family: Helvetica, Arial, sans-serif; font-size:16px; background:var(--accent); color:#fff; border:none; padding:14px 26px; border-radius:6px; cursor:pointer; justify-self:start; }
   footer { border-top:1px solid var(--line); margin-top:48px; padding:24px 0 40px; font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--muted); }
-  @media (max-width:640px){ h1{font-size:36px;} .cards{grid-template-columns:1fr;} }
+  @media (max-width:640px){ h1{font-size:36px;} .cards{grid-template-columns:1fr;} .stats{grid-template-columns:1fr 1fr;} .req{flex-wrap:wrap;} .req .who{flex:1 1 calc(100% - 58px);} .req .tag{margin-left:58px; white-space:normal;} .reqcard-head{flex-wrap:wrap; gap:4px;} table.funds td.src{white-space:normal;} }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"CoSell Works","description":"Pipeline for commercial ServiceNow partners: AE co-sell positioning, signal-led account lists, and MDF-funded demand programs.","url":"https://webookleads.com/","founder":{"@type":"Person","name":"Danny Gleason"},"areaServed":"United States","address":{"@type":"PostalAddress","addressLocality":"Reston","addressRegion":"VA","addressCountry":"US"}}
@@ -95,6 +104,18 @@
 </section>
 
 <section>
+  <h2>An ecosystem of 2,700 partners, most of them still waiting for referrals</h2>
+  <p>ServiceNow rebuilt its partner program in January 2026: a modernized tier structure, a single annual membership fee, and one investment portfolio covering demand building, deal closing and deployment. For a practice that wants to grow, the plain reading is simple. The vendor will now fund more of the work that creates pipeline, and it has said so in writing.</p>
+  <p>The catch is that funding follows a plan. Partners who arrive with named accounts, a pipeline case and a reporting rhythm get approved, and get funded again. Partners who ask for a booth and a brochure get the booth and the brochure, and very little pipeline. The distance between those two outcomes is the service we sell.</p>
+  <div class="stats">
+    <div class="stat"><div class="big">2,700+</div><div class="lbl">ServiceNow partners globally</div><div class="src">ServiceNow, Jan 2026</div></div>
+    <div class="stat"><div class="big">100%</div><div class="lbl">MDF reimbursement available for select demand-building activities</div><div class="src">ServiceNow partner program</div></div>
+    <div class="stat"><div class="big">1,000+</div><div class="lbl">Existing partners moving into the redesigned Build Program by March 2026</div><div class="src">ServiceNow, Jan 2026</div></div>
+    <div class="stat"><div class="big">5</div><div class="lbl">End-customer accounts with a live ServiceNow platform requisition on today's list</div><div class="src">This page, refreshed daily</div></div>
+  </div>
+</section>
+
+<section>
   <h2>How it works</h2>
   <ol class="steps">
     <li><b>The account list</b>25 to 50 named accounts, each with a live signal — an open ServiceNow requisition, a leadership change, an expiring incumbent — mapped against the territories of your ServiceNow account executives.</li>
@@ -103,6 +124,29 @@
     <li><b>Co-sell and outreach</b>Introductions through your partner manager and leadership, plus per-person outreach to the named accounts. Replies go to a named person, never a shared inbox.</li>
     <li><b>Meetings, briefed</b>Every booked meeting arrives with a one-page brief: account context, the signal, the stakeholders, the likely first engagement.</li>
     <li><b>The report and the claim</b>A monthly report split by source — AE channel or outbound — and the proof-of-performance pack that turns one period's results into the next period's funding.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="eyebrow" style="margin-top:0">ServiceNow Partner Program (2026)</div>
+  <h2>Partner funds — and how to actually claim them</h2>
+  <p>Registered, Select, Premier and Elite, plus a new Access tier for entry-stage partners, under a single annual membership fee. Checked November 2026.</p>
+  <table class="funds">
+    <tr><th>Fund or incentive</th><th>What it covers</th><th>Source</th></tr>
+    <tr><td>Market Development Fund (MDF)</td><td>New funding opportunities with up to 100% reimbursement for select activities, aimed at helping eligible partners build demand and generate pipeline.</td><td class="src">Official</td></tr>
+    <tr><td>Strategic Investment Fund (SIF)</td><td>Targeted funding to accelerate specific high-impact customer opportunities. A separate conversation from general MDF.</td><td class="src">Official</td></tr>
+    <tr><td>Sell-through, deployment and specialization incentives</td><td>Rewards for driving customer value and deepening technical expertise. Useful context when you model the full return on a funded program.</td><td class="src">Official</td></tr>
+    <tr><td>Demand Center</td><td>Prebuilt lead-generation packages run with an outside program management agency, described in ServiceNow's partner marketing. Confirm the current packages in your partner portal.</td><td class="src">Official</td></tr>
+  </table>
+  <h2 style="margin-top:36px">From proposal to reimbursement</h2>
+  <p>ServiceNow changes fund rules and reimbursement rates by period and tier, so confirm every detail in your partner portal and with your partner manager before you commit spend.</p>
+  <ol class="steps">
+    <li><b>Confirm eligibility and the activity list</b>Ask your partner manager which activities qualify for 100% reimbursement at your tier this period, what the cost-share is on the rest, and the proposal and claim deadlines. Get it in writing before you plan anything.</li>
+    <li><b>Build the account list first</b>Pick 50 to 200 named accounts with convergent signals, and overlay the accounts your ServiceNow account executives already own. A request built on their accounts reads as pipeline support, not marketing spend.</li>
+    <li><b>Write the proposal as a pipeline plan</b>State the audience, the activities, line-item costs, the timeline, and a conservative target for meetings, qualified opportunities and pipeline value. Tie every activity to a ServiceNow priority such as Now Assist or a named workflow.</li>
+    <li><b>Run it with evidence capture built in</b>Tag every touch with campaign IDs, and keep attendee lists, screenshots, sent-email logs, invoices and the co-branding approvals. Capturing proof during delivery is far cheaper than reconstructing it at claim time.</li>
+    <li><b>Submit the claim with a results summary</b>File invoices and proof of execution inside the claim window, and attach a one-page outcome report: meetings held, opportunities registered, pipeline by account. Partners who report outcomes, not just receipts, get funded again.</li>
+    <li><b>Register deals and close the loop</b>Register sourced opportunities in the partner portal so they count toward incentives and tier metrics, then use the results to size the next period's request and a separate Strategic Investment Fund ask.</li>
   </ol>
 </section>
 
