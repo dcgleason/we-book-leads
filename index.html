@@ -14,6 +14,14 @@
   header { padding:16px 0 12px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; background:#fff; z-index:50; border-bottom:1px solid var(--line); }
   .hcta { display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
   .hcta .audit-link { font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+  .hright { display:flex; align-items:flex-start; gap:12px; }
+  .burger { background:#fff; border:1px solid var(--line); border-radius:10px; width:44px; height:44px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; cursor:pointer; flex:none; }
+  .burger span { display:block; width:20px; height:2px; background:var(--ink); }
+  .menu { position:absolute; top:100%; left:0; right:0; background:#fff; border-bottom:1px solid var(--line); display:none; padding:8px 0 12px; z-index:49; }
+  .menu.open { display:block; }
+  .menu a { display:block; padding:11px 2px; font-family: Helvetica, Arial, sans-serif; font-size:16px; color:var(--ink); text-decoration:none; border-bottom:1px solid #eef0f2; }
+  .menu a:last-child { border-bottom:none; }
+  section[id] { scroll-margin-top:120px; }
   .brand { font-family: Helvetica, Arial, sans-serif; font-weight:700; font-size:20px; letter-spacing:-0.02em; }
   .brand span { color:var(--accent); }
   header a.call { font-family: Helvetica, Arial, sans-serif; font-size:15px; font-weight:600; color:#fff; background:var(--accent); text-decoration:none; padding:11px 20px; border-radius:999px; }
@@ -87,10 +95,26 @@
 
 <header>
   <div class="brand">CoSell<span>Works</span></div>
+  <div class="hright">
   <div class="hcta">
   <a class="call" href="https://api.leadconnectorhq.com/widget/booking/XblDbYPmGivmghzxtjNF">Book a call</a>
   <a class="audit-link" href="free-audit.html">Or start with a free pipeline audit</a>
   </div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+  </div>
+<nav class="menu" id="site-menu">
+  <a href="#plays">The program</a>
+  <a href="#accounts">Buyer accounts</a>
+  <a href="#events">Events</a>
+  <a href="partner-mdf-guide.html">MDF guide</a>
+  <a href="free-audit.html">Free pipeline audit</a>
+  <a href="#who">Who runs it</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+</nav>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.getElementById('site-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+</script>
 </header>
 
 <div class="hero">
@@ -130,7 +154,7 @@
   </div>
 </section>
 
-<section>
+<section id="funds">
   <div class="eyebrow" style="margin-top:0">ServiceNow Partner Program (2026)</div>
   <h2>Partner funds — and how to actually claim them</h2>
   <p>Registered, Select, Premier and Elite, plus a new Access tier for entry-stage partners, under a single annual membership fee. Checked November 2026.</p>
@@ -153,7 +177,7 @@
   </ol>
 </section>
 
-<section>
+<section id="plays">
   <div class="eyebrow">Plays</div>
   <h2>The program. Stage by stage, fund-eligible where possible.</h2>
   <p>Every engagement runs the same plays in the same order. Each is labeled by funnel stage and, where it applies, fund eligibility under the January 2026 program as described on this page. Eligibility is confirmed in writing before any spend, because each proposal is decided on its own merits.</p>
@@ -169,7 +193,7 @@
   </ol>
 </section>
 
-<section>
+<section id="events">
   <h2>Events worth planning a program around</h2>
   <p>A sponsorship is the easiest event spend to get approved and the weakest return on this page. The play that works is meetings with named accounts, booked before the event and followed up inside a week. CoSell Works runs that pipeline work remotely, for the client: the named-account list, the outreach that books the meetings, the one-page briefs, and the follow-up. Your team attends. The meetings are already booked when they get there. These are the dates a ServiceNow practice plans around.</p>
   <ol class="steps">
@@ -179,7 +203,7 @@
   </ol>
 </section>
 
-<section>
+<section id="accounts">
   <h2>Top ServiceNow buyer accounts. Hiring for the platform right now.</h2>
   <p>Built every morning from live job postings with ServiceNow-specific titles such as ServiceNow Architect and ServiceNow Developer. Consulting, systems design and staffing firms are excluded, so the list holds buyers, not competitors. Geography is the United States. Company, requisition and segment are verified against the posting itself. The why-reach-out line is our analysis.</p>
   <div class="tblwrap"><table class="accts">
@@ -255,12 +279,12 @@
   <p>Capacity is deliberately small. Every program is run personally, in a bounded number of hours each week, so engagements stay limited to one or two partners at a time. When those spots are taken, the next pilot starts with the following fund cycle.</p>
 </section>
 
-<section>
+<section id="who">
   <h2>Who runs it</h2>
   <p>CoSell Works is run by Danny Gleason: seven years delivering ServiceNow, Certified System Administrator and Certified Application Developer, with a specialty in IRM and SecOps. The work is practitioner-to-practitioner. Buyers meet the person who built the program, and your consultants appear early, because buyers want to meet the people who will do the work.</p>
 </section>
 
-<section class="faq">
+<section class="faq" id="faq">
   <h2>Questions</h2>
   <h3>Where do the meetings actually come from?</h3>
   <p>Two sources, in this order: ServiceNow account executives bringing you into deals, and signal-led outbound to the named account list. The monthly report shows which source produced what.</p>
@@ -313,7 +337,7 @@
   <p><b>Claim window:</b> the period after an activity in which invoices and evidence must be filed.</p>
 </section>
 
-<section>
+<section id="contact">
   <h2>Prefer to write first?</h2>
   <p>Send a note and it comes straight to me. A few lines on your practice and where pipeline is stuck is plenty.</p>
   <form class="lead" action="https://formsubmit.co/danny.c.gleason@gmail.com" method="POST">
