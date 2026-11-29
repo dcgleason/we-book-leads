@@ -26,6 +26,18 @@
   section { padding:40px 0 8px; border-top:1px solid var(--line); margin-top:40px; }
   h2 { font-size:26px; line-height:1.25; margin-bottom:14px; }
   p { font-size:17px; margin-bottom:14px; }
+  .reqcard { border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:36px; background:#fff; }
+  .reqcard-head { display:flex; justify-content:space-between; align-items:center; gap:12px; background:#f6f8f7; border-bottom:1px solid var(--line); padding:12px 18px; font-family:ui-monospace, 'Courier New', monospace; font-size:13.5px; color:var(--muted); }
+  .reqcard-head .dots { color:#c3cad2; letter-spacing:2px; }
+  .reqcard-head .rows { white-space:nowrap; }
+  .req { display:flex; align-items:center; gap:14px; padding:16px 18px; border-bottom:1px dashed var(--line); }
+  .req:last-child { border-bottom:none; }
+  .req .num { font-family:ui-monospace, 'Courier New', monospace; font-size:12.5px; font-weight:700; color:var(--muted); background:#eef1f4; border-radius:6px; padding:4px 8px; }
+  .req .who { flex:1; min-width:0; }
+  .req .co { font-family:Helvetica, Arial, sans-serif; font-size:16.5px; font-weight:600; color:var(--ink); }
+  .req .meta { font-family:Helvetica, Arial, sans-serif; font-size:13.5px; color:var(--muted); }
+  .req .tag { font-family:ui-monospace, 'Courier New', monospace; font-size:12px; color:var(--accent); background:#e7f2ed; border-radius:6px; padding:5px 9px; white-space:nowrap; }
+  .reqnote { font-size:13.5px; color:var(--muted); font-family:Helvetica, Arial, sans-serif; margin-top:12px; }
   .short-answer { background:#f6f8f7; border:1px solid var(--line); border-radius:8px; padding:22px 24px; }
   .short-answer p { margin-bottom:0; }
   ol.steps { list-style:none; counter-reset:step; }
@@ -65,6 +77,16 @@
 <p class="sub">ServiceNow now covers up to 100% of select demand-building activities through partner MDF. We build the account-based program, write the funding proposal behind it, run the program, and deliver the proof-of-performance pack your partner manager needs to sign off on the claim.</p>
 <div class="cta-row"><a class="btn" href="https://api.leadconnectorhq.com/widget/booking/XblDbYPmGivmghzxtjNF">Book a 15-minute call</a></div>
 </div>
+
+<div class="reqcard">
+  <div class="reqcard-head"><span><span class="dots">● ● ●</span>&nbsp;&nbsp;ServiceNow accounts with a live platform requisition</span><span class="rows">5 rows</span></div>
+  <div class="req"><span class="num">01</span><div class="who"><div class="co">Caterpillar</div><div class="meta">ServiceNow Administrator · Enterprise / United States</div></div><span class="tag">Live ServiceNow job requisition</span></div>
+  <div class="req"><span class="num">02</span><div class="who"><div class="co">Black &amp; Veatch</div><div class="meta">ServiceNow Platform Architect &amp; Engineering Lead · Enterprise / United States</div></div><span class="tag">Live ServiceNow job requisition</span></div>
+  <div class="req"><span class="num">03</span><div class="who"><div class="co">State Street</div><div class="meta">ServiceNow System Administrator / Development Lead · Enterprise / United States</div></div><span class="tag">Live ServiceNow job requisition</span></div>
+  <div class="req"><span class="num">04</span><div class="who"><div class="co">First Citizens Bank</div><div class="meta">ServiceNow Developer · Enterprise / United States</div></div><span class="tag">Live ServiceNow job requisition</span></div>
+  <div class="req"><span class="num">05</span><div class="who"><div class="co">LightFeather</div><div class="meta">ServiceNow Architect · Mid-market / United States</div></div><span class="tag">Live ServiceNow job requisition</span></div>
+</div>
+<p class="reqnote">Pulled from public job boards on Nov 29, 2026. A live platform requisition means budget, headcount, and a platform that has to grow — the accounts your AEs are already watching. Your named list is built the same way, matched to their territories.</p>
 
 <section>
   <div class="short-answer">
