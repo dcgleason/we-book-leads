@@ -3,267 +3,220 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CoSell Works — Pipeline for ServiceNow Partners</title>
-<meta name="description" content="Pipeline for commercial ServiceNow partners: AE co-sell positioning, a signal-led account list, and MDF-funded demand programs, run by a ServiceNow practitioner.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://cosellworks.com/">
-<meta property="og:title" content="CoSell Works — Pipeline for ServiceNow Partners">
-<meta property="og:description" content="Pipeline for commercial ServiceNow partners: AE co-sell positioning, a signal-led account list, and MDF-funded demand programs, run by a ServiceNow practitioner.">
-<meta property="og:image" content="https://cosellworks.com/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://cosellworks.com/og-image.png">
+<title>We Book Leads | Booked jobs from your past customers</title>
+<meta name="description" content="We book jobs from the customers you already have. You pay $85 per appointment that shows. Nothing otherwise.">
 <style>
-  :root { --ink:#14213d; --muted:#5a6472; --accent:#0b6e4f; --line:#e3e6ea; --bg:#ffffff; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-  .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
-  .hero { background-image:linear-gradient(rgba(20,33,61,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(20,33,61,.05) 1px, transparent 1px); background-size:76px 76px; padding-bottom:36px; }
-  header { padding:16px 0 12px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; background:#fff; z-index:50; border-bottom:1px solid var(--line); }
-  .hcta { display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
-  .hcta .audit-link { font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
-  .hright { display:flex; align-items:flex-start; gap:12px; }
-  .burger { background:#fff; border:1px solid var(--line); border-radius:10px; width:44px; height:44px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; cursor:pointer; flex:none; }
-  .burger span { display:block; width:20px; height:2px; background:var(--ink); }
-  .menu { position:absolute; top:100%; left:0; right:0; background:#fff; border-bottom:1px solid var(--line); display:none; padding:8px 0 12px; z-index:49; }
-  .menu.open { display:block; }
-  .menu a { display:block; padding:11px 2px; font-family: Helvetica, Arial, sans-serif; font-size:16px; color:var(--ink); text-decoration:none; border-bottom:1px solid #eef0f2; }
-  .menu a:last-child { border-bottom:none; }
-  section[id] { scroll-margin-top:120px; }
-  .brand { font-family: Helvetica, Arial, sans-serif; font-weight:700; font-size:20px; letter-spacing:-0.02em; color:inherit; text-decoration:none; }
-  .brand span { color:var(--accent); }
-  header a.call { font-family: Helvetica, Arial, sans-serif; font-size:15px; font-weight:600; color:#fff; background:var(--accent); text-decoration:none; padding:11px 20px; border-radius:999px; }
-  .eyebrow { font-family: ui-monospace, 'Courier New', monospace; font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin:52px 0 18px; }
-  .eyebrow::before { content:""; display:inline-block; width:8px; height:8px; background:var(--accent); margin-right:10px; }
-  h1 { font-family: Helvetica, Arial, sans-serif; font-size:56px; line-height:1.03; font-weight:800; letter-spacing:-0.03em; }
-  h1 .fade { color:#9aa5b1; }
-  .sub { font-family: Helvetica, Arial, sans-serif; font-size:19px; line-height:1.55; color:#2c3644; margin-top:22px; max-width:640px; }
-  .cta-row { margin:30px 0 8px; }
-  a.btn { display:inline-block; font-family: Helvetica, Arial, sans-serif; font-size:16px; background:var(--accent); color:#fff; text-decoration:none; padding:14px 26px; border-radius:6px; }
-.wrap p a, .wrap li a { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
-  .under { font-size:14px; color:var(--muted); margin-top:12px; font-family: Helvetica, Arial, sans-serif; }
-  section { padding:40px 0 8px; border-top:1px solid var(--line); margin-top:40px; }
-  h2 { font-size:26px; line-height:1.25; margin-bottom:14px; }
-  p { font-size:17px; margin-bottom:14px; }
-  .reqcard { border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:36px; background:#fff; }
-  .reqcard-head { display:flex; justify-content:space-between; align-items:center; gap:12px; background:#f6f8f7; border-bottom:1px solid var(--line); padding:12px 18px; font-family:ui-monospace, 'Courier New', monospace; font-size:13.5px; color:var(--muted); }
-  .reqcard-head .dots { color:#c3cad2; letter-spacing:2px; }
-  .reqcard-head .rows { white-space:nowrap; }
-  .req { display:flex; align-items:center; gap:14px; padding:16px 18px; border-bottom:1px dashed var(--line); }
-  .req:last-child { border-bottom:none; }
-  .req .num { font-family:ui-monospace, 'Courier New', monospace; font-size:12.5px; font-weight:700; color:var(--muted); background:#eef1f4; border-radius:6px; padding:4px 8px; }
-  .req .who { flex:1; min-width:0; }
-  .req .co { font-family:Helvetica, Arial, sans-serif; font-size:16.5px; font-weight:600; color:var(--ink); }
-  .req .meta { font-family:Helvetica, Arial, sans-serif; font-size:13.5px; color:var(--muted); }
-  .req .tag { font-family:ui-monospace, 'Courier New', monospace; font-size:12px; color:var(--accent); background:#e7f2ed; border-radius:6px; padding:5px 9px; white-space:nowrap; }
-  .req .why { font-size:13.5px; color:#2c3644; margin-top:5px; line-height:1.5; }
-  .req .why b { color:var(--ink); }
-  .reqnote { font-size:13.5px; color:var(--muted); font-family:Helvetica, Arial, sans-serif; margin-top:12px; }
-  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:28px; }
-  .stat .big { font-family:Helvetica, Arial, sans-serif; font-size:34px; font-weight:800; letter-spacing:-0.02em; color:var(--ink); line-height:1.1; }
-  .stat .lbl { font-size:14.5px; color:#2c3644; margin-top:5px; line-height:1.45; }
-  table.funds { width:100%; border-collapse:collapse; font-size:15.5px; margin-top:8px; }
-  table.funds th { text-align:left; font-family:ui-monospace, 'Courier New', monospace; font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); padding:10px 14px 10px 0; border-bottom:1px solid var(--line); }
-  table.funds td { padding:13px 14px 13px 0; border-bottom:1px solid var(--line); vertical-align:top; color:#2c3644; }
-  table.funds td:first-child { font-family:Helvetica, Arial, sans-serif; font-weight:700; font-size:15px; color:var(--ink); }
-  .short-answer { background:#f6f8f7; border:1px solid var(--line); border-radius:8px; padding:22px 24px; }
-  .short-answer p { margin-bottom:0; }
-  ol.steps { list-style:none; counter-reset:step; }
-  ol.steps li { counter-increment:step; padding:14px 0 14px 52px; position:relative; border-bottom:1px solid var(--line); font-size:17px; }
-  ol.steps li:last-child { border-bottom:none; }
-  section ul { margin:12px 0 4px 22px; }
-  section ul li { margin-bottom:9px; }
-  .tblwrap { overflow-x:auto; margin-top:20px; }
-  table.accts { width:100%; border-collapse:collapse; font-size:15px; min-width:660px; }
-  table.accts th { text-align:left; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); padding:8px 10px; border-bottom:2px solid var(--line); }
-  table.accts td { padding:10px; border-bottom:1px solid var(--line); vertical-align:top; }
-  .ptag { display:inline-block; font-family:Helvetica,Arial,sans-serif; font-size:11.5px; font-weight:600; color:var(--accent); background:#e7f3ee; border-radius:999px; padding:2px 10px; margin-left:8px; vertical-align:middle; white-space:nowrap; }
-  ol.steps li::before { content:counter(step, decimal-leading-zero); position:absolute; left:0; top:14px; font-family: Helvetica, Arial, sans-serif; font-weight:700; color:var(--accent); font-size:15px; }
-  ol.steps b { display:block; font-size:17px; }
-  .cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-  .card { border:1px solid var(--line); border-radius:8px; padding:20px; }
-  .card h3 { font-size:19px; margin-bottom:8px; }
-  .card p { font-size:15.5px; color:#2c3644; margin-bottom:0; }
-  .faq h3 { font-size:18px; margin:20px 0 6px; }
-  .faq p { font-size:16px; color:#2c3644; }
-  form.lead { display:grid; gap:12px; max-width:560px; margin-top:6px; }
-  form.lead label { font-family: Helvetica, Arial, sans-serif; font-size:14px; font-weight:600; color:var(--muted); }
-  form.lead input, form.lead textarea { width:100%; margin-top:5px; padding:12px 14px; border:1px solid var(--line); border-radius:6px; background:#fff; font:inherit; font-size:16px; color:var(--ink); }
-  form.lead textarea { min-height:110px; resize:vertical; }
-  form.lead button { font-family: Helvetica, Arial, sans-serif; font-size:16px; background:var(--accent); color:#fff; border:none; padding:14px 26px; border-radius:6px; cursor:pointer; justify-self:start; }
-  footer { border-top:1px solid var(--line); margin-top:48px; padding:24px 0 40px; font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--muted); }
-  @media (max-width:640px){ h1{font-size:36px;} .cards{grid-template-columns:1fr;} .stats{grid-template-columns:1fr 1fr;} .req{flex-wrap:wrap;} .req .who{flex:1 1 calc(100% - 58px);} .req .tag{margin-left:58px; white-space:normal;} .reqcard-head{flex-wrap:wrap; gap:4px;} }
+  :root{
+    --accent:#0b5cad;
+    --accent-dark:#084a8a;
+    --ink:#14181d;
+    --muted:#4a5560;
+    --line:#d9dee3;
+    --soft:#f2f6fa;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    font-size:19px;
+    line-height:1.5;
+    background:#fff;
+    padding-bottom:76px;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px;}
+  header{border-bottom:1px solid var(--line);padding:16px 0;}
+  .brand{font-size:22px;font-weight:800;letter-spacing:-.02em;}
+  .brand span{color:var(--accent);}
+  section{padding:40px 0 8px;}
+  h1{font-size:36px;line-height:1.15;letter-spacing:-.02em;font-weight:800;}
+  h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;font-weight:800;margin-bottom:14px;}
+  p{margin-bottom:14px;}
+  .sub{font-size:21px;color:var(--muted);margin-top:14px;}
+  .btn{
+    display:block;width:100%;text-align:center;
+    background:var(--accent);color:#fff;font-weight:700;font-size:20px;
+    padding:16px 20px;border-radius:10px;text-decoration:none;margin:22px 0 10px;
+  }
+  .btn:active{background:var(--accent-dark);}
+  .under-btn{font-size:16px;color:var(--muted);text-align:center;}
+  .steps{list-style:none;counter-reset:step;}
+  .steps li{
+    counter-increment:step;position:relative;
+    padding:14px 0 14px 52px;border-bottom:1px solid var(--line);
+  }
+  .steps li:last-child{border-bottom:none;}
+  .steps li::before{
+    content:counter(step);position:absolute;left:0;top:12px;
+    width:36px;height:36px;border-radius:50%;
+    background:var(--accent);color:#fff;font-weight:800;font-size:19px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .steps strong{display:block;font-size:20px;}
+  .label{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .phone{
+    border:2px solid var(--ink);border-radius:28px;padding:22px 16px 16px;
+    max-width:380px;margin:0 auto;background:#fff;
+  }
+  .phone .pname{text-align:center;font-weight:700;font-size:16px;color:var(--muted);margin-bottom:16px;}
+  .msg{max-width:82%;padding:10px 14px;border-radius:18px;margin-bottom:10px;font-size:17px;line-height:1.4;}
+  .msg.out{background:var(--soft);border:1px solid var(--line);margin-right:auto;border-bottom-left-radius:4px;}
+  .msg.in{background:var(--accent);color:#fff;margin-left:auto;border-bottom-right-radius:4px;}
+  .math-box{border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .math-row{display:flex;justify-content:space-between;align-items:baseline;padding:16px 18px;border-bottom:1px solid var(--line);}
+  .math-row:last-child{border-bottom:none;}
+  .math-row .what{font-size:18px;padding-right:14px;}
+  .math-row .cost{font-size:22px;font-weight:800;white-space:nowrap;}
+  .math-row.us{background:var(--soft);}
+  .math-row.us .cost{color:var(--accent);}
+  .faq{border-top:1px solid var(--line);}
+  .faq div{padding:16px 0;border-bottom:1px solid var(--line);}
+  .faq strong{display:block;font-size:19px;margin-bottom:6px;}
+  .faq p{margin:0;color:var(--muted);}
+  .pilot{background:var(--soft);border-radius:12px;padding:22px;margin-top:8px;}
+  .pilot p{margin:0;}
+  footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 10px;font-size:16px;color:var(--muted);}
+  footer .fname{font-weight:800;color:var(--ink);font-size:18px;margin-bottom:6px;}
+  footer a{color:var(--accent);}
+  .sticky{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    background:#fff;border-top:1px solid var(--line);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  }
+  .sticky a{
+    display:block;text-align:center;background:var(--accent);color:#fff;
+    font-weight:700;font-size:19px;padding:14px;border-radius:10px;text-decoration:none;
+  }
+  @media (min-width:640px){
+    h1{font-size:44px;}
+    .btn{display:inline-block;width:auto;padding:16px 34px;}
+    .under-btn{text-align:left;}
+    body{padding-bottom:0;}
+    .sticky{display:none;}
+  }
 </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"CoSell Works","description":"Pipeline for commercial ServiceNow partners: AE co-sell positioning, signal-led account lists, and MDF-funded demand programs.","url":"https://webookleads.com/","founder":{"@type":"Person","name":"Danny Gleason"},"areaServed":"United States","address":{"@type":"PostalAddress","addressLocality":"Reston","addressRegion":"VA","addressCountry":"US"}}
-</script>
 </head>
 <body>
-<div class="wrap">
 
 <header>
-  <a class="brand" href="#top" aria-label="CoSell Works — back to top">CoSell<span>Works</span></a>
-  <div class="hright">
-  <div class="hcta">
-  <a class="call" href="https://calendly.com/danny-c-gleason/30min">Book an initial call</a>
-  
+  <div class="wrap">
+    <div class="brand">We Book <span>Leads</span></div>
   </div>
-  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
-  </div>
-<nav class="menu" id="site-menu">
-  <a href="https://calendly.com/danny-c-gleason/30min">Book an initial call</a>
-  <a href="#plays">Plays</a>
-  <a href="#funds">Partner funds</a>
-  <a href="partner-mdf-guide.html">MDF guide</a>
-  <a href="#who">Who runs it</a>
-  <a href="#faq">Questions</a>
-  <a href="#contact">Contact</a>
-</nav>
-<script>
-(function(){var b=document.querySelector('.burger'),m=document.getElementById('site-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
-</script>
 </header>
 
-<div class="hero" id="top">
+<main class="wrap">
 
-<div class="eyebrow">System integrators / ServiceNow partners</div>
-<h1>Pipeline for your ServiceNow practice, <span class="fade">funded with the MDF you are already entitled to.</span></h1>
-<p class="sub">ServiceNow now covers up to 100% of select demand-building activities through partner MDF. We build the account-based program, write the funding proposal behind it, run the program, and deliver the proof-of-performance pack your partner manager needs to sign off on the claim.</p>
-<div class="cta-row"><a class="btn" href="https://calendly.com/danny-c-gleason/30min">Book a 15-minute initial call</a></div>
+  <section>
+    <h1>We book jobs from the customers you already have.</h1>
+    <p class="sub">You pay $85 per appointment that shows. Nothing otherwise.</p>
+    <a class="btn" href="https://calendly.com/danny-c-gleason/30min">Book a 15-minute call</a>
+    <p class="under-btn">No setup fee. No monthly fee. No contract.</p>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>
+        <strong>You export your past-customer list.</strong>
+        From Jobber, Housecall Pro, or a spreadsheet. Names and phone numbers are all we need.
+      </li>
+      <li>
+        <strong>We text them in your company's name.</strong>
+        We work the replies and book tune-ups and repairs straight onto your calendar.
+      </li>
+      <li>
+        <strong>You pay only for appointments that show.</strong>
+        $85 each. If an appointment does not show, you do not pay for it.
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <p class="label">Example conversation</p>
+    <div class="phone">
+      <div class="pname">Text message</div>
+      <div class="msg out">Hi Mrs. Alvarez, this is Smith Heating &amp; Air. It's been about a year since your last heating tune-up. We have openings this week. Want us to get you on the schedule? Reply STOP to opt out.</div>
+      <div class="msg in">Yes, mornings work best for me</div>
+      <div class="msg out">We can do Thursday at 9 AM or Friday at 10 AM. Which works?</div>
+      <div class="msg in">Thursday at 9</div>
+      <div class="msg out">You're booked for Thursday at 9 AM. We'll text a reminder the day before. Thanks!</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The math</h2>
+    <div class="math-box">
+      <div class="math-row">
+        <div class="what">A booked job from paid leads</div>
+        <div class="cost">$116–$540</div>
+      </div>
+      <div class="math-row us">
+        <div class="what">A booked job from your own past customers</div>
+        <div class="cost">$85</div>
+      </div>
+    </div>
+    <p style="margin-top:12px;font-size:16px;color:var(--muted);">Paid-lead range: 2026 industry benchmarks. Shared leads get sold to several shops at once. Your past customers already know your work, and you are the only shop we text them for.</p>
+  </section>
+
+  <section>
+    <h2>Your first 200 customers are free</h2>
+    <div class="pilot">
+      <p>We run your first 200 past customers free. You see the booked appointments before you pay anything. If it works, we keep going at $85 per appointment that shows. If it doesn't, you owe nothing.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who this fits</h2>
+    <p>Best for shops with 3–15 trucks and 1,000+ past customers, using Jobber, Housecall Pro, or spreadsheets.</p>
+    <p>If your list is smaller, book a call anyway and we'll tell you straight whether it's worth running.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <div class="faq">
+      <div>
+        <strong>Who do you text?</strong>
+        <p>Only your existing customers. The people on the list you give us. We never buy lists and we never text strangers for you.</p>
+      </div>
+      <div>
+        <strong>Can they opt out?</strong>
+        <p>Yes. Every first message includes an opt-out, and anyone who replies STOP is never texted again.</p>
+      </div>
+      <div>
+        <strong>What counts as "shows"?</strong>
+        <p>Your tech arrived and the customer was there. If the customer isn't home, it doesn't count and you don't pay.</p>
+      </div>
+      <div>
+        <strong>Do I need new software?</strong>
+        <p>No. We work with the list you export and the calendar you already use.</p>
+      </div>
+      <div>
+        <strong>What if nobody books?</strong>
+        <p>You pay nothing. There is no fee unless an appointment shows.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>See what your old list is worth</h2>
+    <p>Book a 15-minute call. We'll look at your list size and tell you how many appointments a run is likely to book.</p>
+    <a class="btn" href="https://calendly.com/danny-c-gleason/30min">Book a 15-minute call</a>
+    <p class="under-btn">Questions first? Email <a href="mailto:danny.c.gleason@gmail.com">danny.c.gleason@gmail.com</a>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">We Book Leads</div>
+    <p>Email: <a href="mailto:danny.c.gleason@gmail.com">danny.c.gleason@gmail.com</a></p>
+    <p><a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a></p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a href="https://calendly.com/danny-c-gleason/30min">Book a call</a>
 </div>
 
-<div class="reqcard">
-  <div class="reqcard-head"><span><span class="dots">● ● ●</span>&nbsp;&nbsp;ServiceNow accounts with a live platform requisition</span><span class="rows">5 rows</span></div>
-  <div class="req"><span class="num">01</span><div class="who"><div class="co">Caterpillar</div><div class="meta">ServiceNow Administrator · Enterprise / United States</div><div class="why"><b>Why now:</b> A dedicated administrator hire at a $112K–$183K band means the instance has outgrown part-time ownership, and new workflow demand is already queuing behind it.</div></div><span class="tag">Live ServiceNow job requisition</span></div>
-  <div class="req"><span class="num">02</span><div class="who"><div class="co">Black &amp; Veatch</div><div class="meta">ServiceNow Platform Architect &amp; Engineering Lead · Enterprise / United States</div><div class="why"><b>Why now:</b> Recruiting at architect-and-lead level rather than support level signals a platform build-out, and build-outs are where partners get brought in.</div></div><span class="tag">Live ServiceNow job requisition</span></div>
-  <div class="req"><span class="num">03</span><div class="who"><div class="co">Cinemark</div><div class="meta">ServiceNow Developer · Enterprise / United States</div><div class="why"><b>Why now:</b> The role builds new modules and integrations with a stated push into AI and automation, including GenAI ticket triage — a platform moving past basic ITSM.</div></div><span class="tag">Live ServiceNow job requisition</span></div>
-  <div class="req"><span class="num">04</span><div class="who"><div class="co">First Citizens Bank</div><div class="meta">ServiceNow Developer · Enterprise / United States</div><div class="why"><b>Why now:</b> A bank hiring platform developers directly is scaling an internal team, and banks at this stage pair internal hires with partner capacity for project peaks.</div></div><span class="tag">Live ServiceNow job requisition</span></div>
-  <div class="req"><span class="num">05</span><div class="who"><div class="co">NiSource</div><div class="meta">Senior ServiceNow Engineer · Enterprise / United States</div><div class="why"><b>Why now:</b> A senior engineer seat at $113,500–$170,300 plus bonus, scoped to technical leadership and knowledge transfer — a regulated utility buying platform depth it is still building internally.</div></div><span class="tag">Live ServiceNow job requisition</span></div>
-</div>
-<p class="reqnote">A live platform requisition means budget, headcount, and a platform that has to grow — the accounts your AEs are already watching.</p>
-<p style="margin-top:12px">A subset of this week's list. The full list is custom-built for your company: every account matched to your practice areas, your certifications, and the work your team can actually deliver. You get it on the call.</p>
-
-
-
-<section>
-  <h2>An ecosystem of 2,700 partners, most of them still waiting for referrals</h2>
-  <p>ServiceNow rebuilt its partner program in January 2026: a modernized tier structure, a single annual membership fee, and one investment portfolio covering demand building, deal closing and deployment. For a practice that wants to grow, the plain reading is simple. The vendor will now fund more of the work that creates pipeline, and it has said so in writing.</p>
-</section>
-
-<section id="plays">
-  <div class="eyebrow">Plays</div>
-  <h2>The method. Stage by stage, from trigger event to deal registration.</h2>
-  <p>Fund Eligibility is confirmed in writing before any spend, because each proposal is decided on its own merits.</p>
-  <ol class="steps">
-    <li><b>Signal-led account list and alliance overlay</b><span class="ptag">No funnel yet</span>Accounts pulled from live ServiceNow requisitions, instance footprint and leadership changes, then mapped against your ServiceNow account executives' territories so both sides agree on the targets. Every hour of outreach after that lands on an account your AEs already agreed is worth winning.</li>
-    <li><b>Practice narrative and proof library</b><span class="ptag">No funnel yet</span>The problem you have solved more often than anyone else, written as one sentence nobody else can copy, with three proof points per workflow. Your sellers and architects end up telling the same story, and a buyer can repeat it accurately to the people who were not in the room.</li>
-    <li><b>Practitioner content and AI search presence</b><span class="ptag">Top of funnel</span>Workflow teardown articles and comparison pages written from delivery experience, so buyers researching ITSM, HRSD or Now Assist find your practice — and so do the AI assistants they ask.</li>
-    <li><b>Co-hosted executive webinar</b><span class="ptag">Top of funnel</span><span class="ptag">Often fund-eligible</span>A 45-minute session with a ServiceNow specialist and one of your customers, promoted only to the named account list and judged on account coverage, not raw registrations.</li>
-    <li><b>Account-based outreach by named architects</b><span class="ptag">Middle of funnel</span><span class="ptag">Often fund-eligible</span>Multi-threaded email, LinkedIn and calling to the buying group at each target account. The first line is written by a practitioner, and replies are handled by a person. The program is run remotely, so your team steps in only when a conversation is real.</li>
-    <li><b>Invite-only roundtable, in person or remote</b><span class="ptag">Middle of funnel</span><span class="ptag">Often fund-eligible</span>Twelve to fifteen senior buyers from target accounts around one operational problem, hosted with the ServiceNow field team — in a target city, or remotely over video. Your team hosts. CoSell Works builds the invite list and fills the seats either way. Your team walks out with working relationships at accounts that were cold before the invitations went out.</li>
-    <li><b>Qualified meeting setting and briefing</b><span class="ptag">Bottom of funnel</span>Confirmed meetings with a written brief for the practice lead: account context, the signal, the stakeholders, and the likely first engagement. No-shows are rebooked, not counted.</li>
-    <li><b>Deal registration and co-sell handoff</b><span class="ptag">Bottom of funnel</span>Every sourced opportunity registered, the ServiceNow account executive briefed, and pipeline reported by account, so the next MDF request writes itself.</li>
-  </ol>
-</section>
-
-<section id="who">
-  <h2>Who runs it</h2>
-  <div style="display:flex;gap:20px;align-items:flex-start"><img src="danny-gleason.jpg" alt="Danny Gleason" style="width:96px;height:96px;border-radius:50%;object-fit:cover;flex:none"><p style="margin:0">CoSell Works is run by Danny Gleason: seven years delivering ServiceNow, Certified System Administrator and Certified Application Developer, with a specialty in IRM and SecOps. The work is practitioner-to-practitioner. Buyers meet the person who built the program, and your consultants appear early, because buyers want to meet the people who will do the work.</p></div>
-</section>
-<section id="funds">
-  <div class="eyebrow" style="margin-top:0">ServiceNow Partner Program (2026)</div>
-  <h2>Partner funds — and how to actually claim them</h2>
-  <p>Registered, Select, Premier and Elite, plus a new Access tier for entry-stage partners, under a single annual membership fee. Checked November 2026.</p>
-  <table class="funds">
-    <tr><th>Fund or incentive</th><th>What it covers</th></tr>
-    <tr><td>Market Development Fund (MDF)</td><td>New funding opportunities with up to 100% reimbursement for select activities, aimed at helping eligible partners build demand and generate pipeline.</td></tr>
-    <tr><td>Strategic Investment Fund (SIF)</td><td>Targeted funding to accelerate specific high-impact customer opportunities. A separate conversation from general MDF.</td></tr>
-    <tr><td>Sell-through, deployment and specialization incentives</td><td>Rewards for driving customer value and deepening technical expertise. Useful context when you model the full return on a funded program.</td></tr>
-    <tr><td>Demand Center</td><td>Prebuilt lead-generation packages run with an outside program management agency, described in ServiceNow's partner marketing. Confirm the current packages in your partner portal.</td></tr>
-  </table>
-  
-</section>
-
-
-
-<section>
-  <h2>A 90-day plan for a ServiceNow practice</h2>
-  <p>Ninety days from kickoff to a filed claim, run by CoSell Works as the outside program manager for your ServiceNow practice. Done for you covers everything around those moments: the account list, the narrative and proof, the fund proposal, the content, the outreach, the briefs, the deal registration and the claim. Your people host the webinar and take the meetings — buyers want the practitioners in the room, so those stay yours.</p>
-  <ul>
-    <li><b>Week 1:</b> kickoff and diagnostic — your tier, your partner manager, your MDF history, and which gap comes first: AE mindshare or outbound.</li>
-    <li><b>Week 2:</b> account list of 50 to 200 agreed with your ServiceNow account team.</li>
-    <li><b>Week 3:</b> practice narrative and proof library built from your delivery record.</li>
-    <li><b>Week 4:</b> MDF proposal submitted with line items and pipeline targets.</li>
-    <li><b>Week 5:</b> outreach sequences and practitioner content built while the proposal is in approval.</li>
-    <li><b>Week 6:</b> outreach live, webinar promoted to named accounts only.</li>
-    <li><b>Week 7:</b> co-hosted webinar held; every attendee followed up inside a week.</li>
-    <li><b>Week 8:</b> second outreach wave to the accounts that engaged; roundtable invitations out.</li>
-    <li><b>Week 9:</b> meetings booked; a written brief goes to your practice lead before each one.</li>
-    <li><b>Week 10:</b> meetings held, opportunities registered in the partner portal.</li>
-    <li><b>Week 11:</b> proof of execution assembled and checked against the approved proposal.</li>
-    <li><b>Week 12:</b> claim filed with proof of execution and a one-page outcome report, and the results size the next fiscal period's request.</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Work with us</h2>
-  <p>Capacity is deliberately small. Every program is run personally, in a bounded number of hours each week, so engagements stay limited to one or two partners at a time. When those spots are taken, the next pilot starts with the following fund cycle.</p>
-</section>
-
-
-
-
-
-
-
-<section class="faq" id="faq">
-  <h2>Questions</h2>
-  <h3>Where do the meetings actually come from?</h3>
-  <p>Two sources, in this order: ServiceNow account executives bringing you into deals, and signal-led outbound to the named account list. The monthly report shows which source produced what.</p>
-  <h3>Can MDF pay for an outside service like this?</h3>
-  <p>Agency-delivered demand generation is a common use of partner funds. Approval is ServiceNow's decision and depends on your tier and the activity, so the proposal names the deliverables and is filed before work starts. What we guarantee is a correctly built proposal and a complete proof pack.</p>
-  <h3>Do you work with federal partners?</h3>
-  <p>No. Commercial partners and ISVs only.</p>
-  <h3>Who takes the meetings?</h3>
-  <p>Your people. Meetings are booked on your practice lead's calendar and briefed the night before.</p>
-  <h3>How do I claim ServiceNow MDF?</h3>
-  <p>Confirm eligible activities and deadlines with your partner manager, submit a proposal with named accounts, line-item costs and pipeline targets, run the approved activities while capturing proof of execution, then file invoices and evidence inside the claim window. Attach a short outcome report covering meetings, registered opportunities and pipeline. Details vary by tier and fiscal period, so check your partner portal.</p>
-  <h3>What does 100% reimbursement mean for ServiceNow partners?</h3>
-  <p>ServiceNow's January 2026 announcement says the Market Development Fund includes new funding opportunities and 100% reimbursement for select activities. It does not mean every activity is fully reimbursed. Which activities qualify, at what rate and for which tiers is set in the partner program, so confirm the current list with your partner manager before you plan spend.</p>
-  
-  
-  
-  <h3>How long before a ServiceNow partner program produces meetings?</h3>
-  <p>Account-based outreach to a signaled list usually produces first conversations within the first six to eight weeks. Content and search presence take one to two quarters to build, then keep producing. Planning a funded program across a full fund period lets both run together and gives you results to report at claim time.</p>
-  
-  
-  
-  
-  
-</section>
-
-
-
-<section id="contact">
-  <h2>Prefer to write first?</h2>
-  <p>Send a note and it comes straight to me. A few lines on your practice and where pipeline is stuck is plenty.</p>
-  <form class="lead" action="https://formsubmit.co/danny.c.gleason@gmail.com" method="POST">
-    <input type="hidden" name="_subject" value="CoSell Works — new inquiry from the site">
-    <input type="hidden" name="_next" value="https://cosellworks.com/">
-    <input type="text" name="_honey" style="display:none">
-    <label>Your name<input type="text" name="name" required autocomplete="name"></label>
-    <label>Company<input type="text" name="company" required autocomplete="organization"></label>
-    <label>Work email<input type="email" name="email" required autocomplete="email"></label>
-    <label>Where is pipeline stuck?<textarea name="message" required></textarea></label>
-    <button type="submit">Send</button>
-  </form>
-</section>
-
-<section>
-  <h2>Start with 15 minutes.</h2>
-  <p>Bring the practice you want to grow. We will tell you plainly whether your gap is AE mindshare or outbound coverage, and what the first 90 days would look like for your practice.</p>
-  <div class="cta-row"><a class="btn" href="https://calendly.com/danny-c-gleason/30min">Book a 15-minute initial call</a></div>
-</section>
-
-</div>
 </body>
 </html>
