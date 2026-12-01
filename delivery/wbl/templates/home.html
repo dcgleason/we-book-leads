@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% block body %}
+<p><a href="/escalations">Open escalations: <strong>{{ open_esc }}</strong></a></p>
+{% for r in rows %}
+<h3>{{ r.client.company_name }} <span class="meta">{{ r.client.twilio_number }} &middot; office {{ r.client.office_email }} / {{ r.client.office_sms }}
+ &middot; A2P campaign {{ r.client.a2p_campaign_id or "not on file" }}</span> <a href="/clients/{{ r.client.id }}" style="font-size:13px">edit</a></h3>
+<table><tr><th>#</th><th>Campaign</th><th>Status</th><th>Owner approval</th><th>Mode</th>
+<th class="n">Sent</th><th class="n">Replies</th><th class="n">Booked</th><th class="n">Kept</th><th class="n">No-shows</th><th class="n">Escalated</th><th>Control</th><th></th></tr>
+{% for x in r.campaigns %}
+<tr><td>{{ x.c.id }}</td><td>{{ x.c.name }}{% if x.c.is_pilot %} <span class="badge">pilot</span>{% endif %}</td>
+<td><span class="badge {{ 'ok' if x.c.status=='active' else 'warn' if x.c.status in ('paused','awaiting_approval') else '' }}">{{ x.c.status }}</span></td>
+<td><span class="badge {{ 'ok' if x.approval=='approved' else 'bad' }}">{{ 'on record' if x.approval=='approved' else 'stale: packet changed' if x.approval=='stale' else 'none' }}</span></td>
+<td>{{ 'dry run' if (x.c.dry_run or dry_run) else 'LIVE' }}</td>
+<td class="n">{{ x.m.texts_sent }}</td><td class="n">{{ x.m.replies }}</td><td class="n">{{ x.m.booked }}</td><td class="n">{{ x.m.kept }}</td>
+<td class="n">{{ x.m.no_shows_removed }}</td><td class="n">{{ x.m.escalations }}</td>
+<td>{% if x.c.status=='active' %}<form class="inline" method="post" action="/campaigns/{{ x.c.id }}/pause"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Pause</button></form>
+{% elif x.c.status=='paused' %}<form class="inline" method="post" action="/campaigns/{{ x.c.id }}/resume"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Resume</button></form>{% endif %}</td>
+<td><a href="/campaigns/{{ x.c.id }}/scorecard">scorecard</a></td></tr>
+{% else %}<tr><td colspan="13">No campaigns yet.</td></tr>{% endfor %}
+</table>
+{% else %}<p>No clients yet. <a href="/clients/new">Add one</a> or run <code>python -m wbl client onboard file.toml</code>.</p>{% endfor %}
+{% endblock %}

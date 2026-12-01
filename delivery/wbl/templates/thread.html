@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}
+<h2>{{ cu.first_name }} {{ cu.last_name }} <span class="meta">{{ cu.phone }} &middot; {{ cu.address }} &middot; campaign {{ campaign_id }} &middot; state <span class="badge">{{ state }}</span></span></h2>
+<div style="display:flex;flex-direction:column">
+{% for m in msgs %}
+<div class="msg {{ 'in' if m.direction=='in' else 'alert' if m.kind in ('office_alert','safety') else 'out' }}">{{ m.body }}
+<div class="meta">{{ 'IN' if m.direction=='in' else 'OUT' }} &middot; {{ m.kind }} &middot; {{ m.from_number }} &rarr; {{ m.to_number }} &middot; {{ m.status }}{% if m.dry_run %} (dry run){% endif %} &middot; {{ m.created_at }} UTC{% if m.error %} &middot; error: {{ m.error }}{% endif %}</div></div>
+{% endfor %}</div>
+{% endblock %}

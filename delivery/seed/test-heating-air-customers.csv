@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,phone,address,last_service_date,serviced_last_30_days,open_complaint,unpaid_invoice
+TH-1001,Alice,Nguyen,(703) 555-0101,"412 Maple Ave, Vienna, VA 22180",2025-10-14,no,no,no
+TH-1002,Brian,Okafor,703-555-0102,"88 Chain Bridge Rd, McLean, VA 22101",2025-03-02,no,no,no
+TH-1003,Carla,Diaz,703.555.0103,"1500 Wilson Blvd, Arlington, VA 22209",2024-11-20,no,no,no
+TH-1004,Derek,Hall,+1 703 555 0104,"9 Elm St, Falls Church, VA 22046",2025-06-30,no,no,no
+TH-1005,Erin,Patel,7035550105,"3201 Fairfax Dr, Fairfax, VA 22030",2024-09-05,no,no,no

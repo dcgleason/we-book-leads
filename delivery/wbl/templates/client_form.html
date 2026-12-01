@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block body %}
+<h2>{{ cl.company_name if cl else "Add client" }}</h2>
+<form method="post"><input type="hidden" name="csrf" value="{{ csrf }}">
+{% for f in fields %}
+<label>{{ f.replace('_',' ') }}</label><input type="text" name="{{ f }}" value="{{ (cl[f] if cl else form.get(f,'')) or '' }}">
+{% endfor %}
+{% if not cl %}
+<h3>Approved offer</h3><p class="meta">The first text must include {company} and "Reply STOP to opt out." Placeholders: {first_name}, {company}.</p>
+{% for f in offer_fields %}<label>{{ f.replace('_',' ') }}</label><textarea name="{{ f }}" rows="2">{{ form.get(f,'') }}</textarea>{% endfor %}
+{% endif %}
+<p><button>Save</button></p></form>
+{% if cl %}
+<h3>Approved offer</h3><p class="meta">Edit the offer in the client's TOML file and re-run <code>client onboard</code>. Any change needs a new approval packet.</p>
+<table>{% for f in offer_fields %}<tr><th>{{ f.replace('_',' ') }}</th><td>{{ cl[f] }}</td></tr>{% endfor %}</table>
+<h3>Open appointment slots</h3>
+<table><tr><th>Slot</th><th>Status</th><th></th></tr>
+{% for s in slots %}<tr><td>{{ s.label }}</td><td>{{ s.status }}</td><td>{% if s.status=='open' %}<form class="inline" method="post" action="/clients/{{ cl.id }}/slots/{{ s.id }}/remove"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Remove</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="3">No slots.</td></tr>{% endfor %}</table>
+<form method="post" action="/clients/{{ cl.id }}/slots"><input type="hidden" name="csrf" value="{{ csrf }}">
+Start <input type="datetime-local" name="start" required> End <input type="datetime-local" name="end" required> <span class="meta">Eastern</span> <button>Add slot</button></form>
+<p class="meta">Customers are added only by importing the client's own list: <code>python -m wbl customers import {{ cl.slug }} list.csv</code></p>
+{% endif %}
+{% endblock %}

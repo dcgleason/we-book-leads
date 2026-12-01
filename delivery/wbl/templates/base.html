@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}We Book Leads{% endblock %} - operator</title>
+<style>
+body{font:14px/1.45 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1b1b1b;margin:0;background:#f6f6f4}
+header{background:#1d2b36;color:#fff;padding:10px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+header a{color:#fff;text-decoration:none} header .sp{flex:1}
+main{max-width:1150px;margin:18px auto;padding:0 16px}
+table{border-collapse:collapse;width:100%;background:#fff;margin:8px 0 18px}
+th,td{border-bottom:1px solid #e4e4e0;padding:7px 8px;text-align:left;vertical-align:top}
+th{background:#fafaf8;font-weight:600}
+.n{text-align:right;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;padding:1px 7px;border-radius:9px;font-size:12px;background:#e8e8e4}
+.ok{background:#d8f0dc}.warn{background:#fff0c2}.bad{background:#f8d4d0}
+.flash{background:#fff7d6;border:1px solid #e9cf74;padding:8px 12px;margin-bottom:12px}
+.dry{background:#fff0c2;color:#5a4500;padding:3px 9px;border-radius:4px;font-weight:600}
+form.inline{display:inline} button{cursor:pointer}
+.msg{max-width:620px;padding:8px 11px;border-radius:10px;margin:6px 0;white-space:pre-wrap}
+.in{background:#fff;border:1px solid #ddd}.out{background:#dcebf8;margin-left:auto}.alert{background:#fbe3d6;margin-left:auto}
+.meta{font-size:11px;color:#666}
+label{display:block;margin:8px 0 2px;font-weight:600} input[type=text],input[type=email],textarea{width:100%;max-width:640px;padding:6px;box-sizing:border-box}
+</style></head><body>
+<header><strong>We Book Leads</strong>
+{% if session.operator %}<a href="/">Clients &amp; campaigns</a><a href="/conversations">Conversations</a><a href="/escalations">Escalations</a><a href="/clients/new">Add client</a>{% endif %}
+<span class="sp"></span>
+{% if dry_run %}<span class="dry">DRY RUN: nothing is sent</span>{% endif %}
+<span class="meta" style="color:#cfd8de">LLM: {{ llm_mode }}</span>
+{% if session.operator %}<form class="inline" method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Log out</button></form>{% endif %}
+</header>
+<main>
+{% for m in get_flashed_messages() %}<div class="flash">{{ m }}</div>{% endfor %}
+{% block body %}{% endblock %}
+</main></body></html>

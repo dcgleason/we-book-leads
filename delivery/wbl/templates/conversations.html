@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block body %}
+<h2>Conversations</h2><p class="meta">Every thread where the customer has replied, newest activity first.</p>
+<table><tr><th>Client</th><th>Customer</th><th>State</th><th>Last message</th><th>When (UTC)</th></tr>
+{% for t in threads %}
+<tr><td>{{ t.company_name }}</td><td><a href="/conversations/{{ t.campaign_id }}/{{ t.customer_id }}">{{ t.first_name }} {{ t.last_name }}</a><br><span class="meta">{{ t.phone }}</span></td>
+<td><span class="badge {{ 'bad' if t.state in ('safety','escalated') else 'ok' if t.state=='booked' else '' }}">{{ t.state }}</span>{% if t.campaign_status!='active' %} <span class="badge warn">campaign {{ t.campaign_status }}</span>{% endif %}</td>
+<td>{{ t.last_body[:120] }}</td><td class="meta">{{ t.last_at }}</td></tr>
+{% else %}<tr><td colspan="5">No replies yet.</td></tr>{% endfor %}</table>
+{% endblock %}

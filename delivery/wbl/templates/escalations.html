@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block body %}
+<h2>Escalation queue</h2>
+<table><tr><th>When (UTC)</th><th>Client</th><th>Customer</th><th>Category</th><th>Summary</th><th>Routed to</th><th></th></tr>
+{% for e in rows %}
+<tr><td class="meta">{{ e.created_at }}</td><td>{{ e.company_name }}</td>
+<td>{% if e.customer_id %}<a href="/conversations/{{ e.campaign_id }}/{{ e.customer_id }}">{{ e.first_name }} {{ e.last_name }}</a><br><span class="meta">{{ e.phone }}</span>{% endif %}</td>
+<td><span class="badge {{ 'bad' if e.category=='safety' else 'warn' }}">{{ e.category }}</span></td><td>{{ e.summary }}</td>
+<td class="meta">{{ e.routed_email }}<br>{{ e.routed_sms }}</td>
+<td>{% if e.resolved_at %}<span class="meta">resolved</span>{% else %}<form method="post" action="/escalations/{{ e.id }}/resolve"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Mark handled</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="7">Nothing escalated.</td></tr>{% endfor %}</table>
+{% endblock %}

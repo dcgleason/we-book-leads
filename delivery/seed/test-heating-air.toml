@@ -1,0 +1,41 @@
+# Demo client. All numbers are in the reserved 555-01xx fictional range.
+[client]
+slug = "test-heating-air"
+company_name = "Test Heating & Air"
+trade = "HVAC"
+owner_name = "Terry Owner"
+owner_email = "owner@testheatingair.example"
+office_email = "office@testheatingair.example"
+office_sms = "+17035550100"
+twilio_number = "+17035550199"
+
+[a2p]
+# Fill these in after you register the brand and campaign in Twilio. Live sends refuse to run without campaign_id.
+messaging_service_sid = ""
+brand_id = ""
+campaign_id = ""
+
+[offer]
+offer_text = "Winter furnace safety check for past customers: $69 (normally $129)."
+visit_price = "$69"
+visit_includes = "Inspect burners, heat exchanger, flue and venting; test safety controls and CO levels; replace a standard 1-inch filter; written report."
+visit_duration = "About 60 minutes."
+first_text_template = "Hi {first_name}, it's {company}. Past customers can book a winter furnace safety check this month for $69 (normally $129). Want a time? Reply YES. Reply STOP to opt out."
+followup_text_template = "{company} here: still want that $69 furnace safety check? A few times are open this week. Reply YES and we'll set it up."
+
+# Times the owner has open. Eastern time.
+[[slots]]
+start = "2026-12-10T08:00"
+end = "2026-12-10T10:00"
+
+[[slots]]
+start = "2026-12-10T13:00"
+end = "2026-12-10T15:00"
+
+[[slots]]
+start = "2026-12-11T10:00"
+end = "2026-12-11T12:00"
+
+[[slots]]
+start = "2026-12-12T09:00"
+end = "2026-12-12T11:00"
