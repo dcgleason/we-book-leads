@@ -75,6 +75,21 @@
   .faq p{margin:0;color:var(--muted);}
   .pilot{background:var(--soft);border-radius:12px;padding:22px;margin-top:8px;}
   .pilot p{margin:0;}
+  .sample-tag{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin-bottom:14px;}
+  .scorecard{border:1px solid var(--line);border-radius:12px;padding:22px 18px;margin-top:8px;background:#fff;}
+  .scorecard .math-box{border:none;}
+  .scorecard .math-row{padding:14px 4px;}
+  .fineprint{font-size:15px;color:var(--muted);margin-top:12px;}
+  .refer-form label{display:block;font-size:17px;font-weight:700;margin:16px 0 6px;}
+  .refer-form input{
+    display:block;width:100%;font:inherit;font-size:18px;
+    padding:13px 14px;border:1px solid var(--line);border-radius:10px;
+  }
+  .refer-form input:focus{outline:2px solid var(--accent);border-color:var(--accent);}
+  .refer-form .btn{border:none;cursor:pointer;font:inherit;font-weight:700;font-size:20px;}
+  .form-ok{display:none;background:var(--soft);border-radius:12px;padding:18px;margin-top:18px;font-weight:700;}
+  details.refer-details summary{list-style:none;cursor:pointer;}
+  details.refer-details summary::-webkit-details-marker{display:none;}
   .scorecard{position:relative;}
   .sample-tag{
     position:absolute;top:-11px;right:14px;z-index:2;
@@ -84,12 +99,6 @@
   }
   .fill-line{display:inline-block;min-width:110px;border-bottom:2px solid var(--muted);}
   .fineprint{font-size:14px;color:var(--muted);}
-  form.refer{margin-top:6px;}
-  form.refer label{display:block;font-size:16px;font-weight:700;margin:14px 0 6px;}
-  form.refer input{
-    display:block;width:100%;font:inherit;font-size:18px;color:var(--ink);
-    padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;
-  }
   button.btn{border:none;cursor:pointer;font-family:inherit;}
   footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 10px;font-size:16px;color:var(--muted);}
   footer .fname{font-weight:800;color:var(--ink);font-size:18px;margin-bottom:6px;}
@@ -222,9 +231,14 @@
   </section>
 
   <section>
-    <p class="label">Refer a Shop</p>
+    <h2>Who this fits</h2>
+    <p>Best for shops with 3–15 trucks and 1,000+ past customers, using Jobber, Housecall Pro, or spreadsheets.</p>
+    <p>If your list is smaller, book a call anyway and we'll tell you straight whether it's worth running.</p>
+  </section>
+
+  <section>
     <h2>Know a contractor who'd want this?</h2>
-    <p>Refer a shop outside your service area. When they run their first batch, you get $425 in credit. That covers 5 kept appointments.</p>
+    <p>Refer another contractor. When they pay for their first appointment, your next 3 appointments are free. That's $255.</p>
     <ol class="steps">
       <li>
         <strong>Send us their name and number.</strong>
@@ -233,31 +247,27 @@
         <strong>They run their free 200-text batch.</strong>
       </li>
       <li>
-        <strong>$425 credit lands on your account.</strong>
+        <strong>Your next 3 appointments are on us.</strong>
       </li>
     </ol>
-    <p class="fineprint">Credit applies to future appointment fees. One credit per referred shop. No cap on referrals.</p>
-    <form class="refer" action="https://formsubmit.co/danny.c.gleason@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="We Book Leads — shop referral">
-      <input type="text" name="_honey" style="display:none">
-      <label for="ref-your-name">Your name</label>
-      <input id="ref-your-name" type="text" name="your_name" required>
-      <label for="ref-your-company">Your company</label>
-      <input id="ref-your-company" type="text" name="your_company" required>
-      <label for="ref-owner-name">Referred owner's name</label>
-      <input id="ref-owner-name" type="text" name="referred_owner_name" required>
-      <label for="ref-their-company">Their company</label>
-      <input id="ref-their-company" type="text" name="referred_company" required>
-      <label for="ref-their-phone">Their phone</label>
-      <input id="ref-their-phone" type="tel" name="referred_phone" required>
-      <button class="btn" type="submit">Refer a shop</button>
-    </form>
-  </section>
-
-  <section>
-    <h2>Who this fits</h2>
-    <p>Best for shops with 3–15 trucks and 1,000+ past customers, using Jobber, Housecall Pro, or spreadsheets.</p>
-    <p>If your list is smaller, book a call anyway and we'll tell you straight whether it's worth running.</p>
+    <p class="fineprint">Credit applies after the referred shop's first paid appointment. One credit per referred shop. No cap on referrals. Credit expires 60 days after it's issued.</p>
+    <details class="refer-details">
+      <summary class="btn">Refer a shop</summary>
+      <form class="refer-form" id="referForm">
+        <label for="yourName">Your name</label>
+        <input id="yourName" name="yourName" type="text" autocomplete="name" required>
+        <label for="yourCompany">Your company</label>
+        <input id="yourCompany" name="yourCompany" type="text" autocomplete="organization" required>
+        <label for="ownerName">Referred owner's name</label>
+        <input id="ownerName" name="ownerName" type="text" autocomplete="name" required>
+        <label for="ownerCompany">Their company</label>
+        <input id="ownerCompany" name="ownerCompany" type="text" autocomplete="organization" required>
+        <label for="ownerPhone">Their phone</label>
+        <input id="ownerPhone" name="ownerPhone" type="tel" autocomplete="tel" required>
+        <button class="btn" type="submit">Send referral</button>
+      </form>
+      <div class="form-ok" id="referOk">Thanks. Your referral is in. We'll take it from here.</div>
+    </details>
   </section>
 
   <section>
@@ -310,6 +320,46 @@
 <div class="sticky">
   <a href="https://calendly.com/danny-c-gleason/30min">Book a call</a>
 </div>
+
+<script>
+/* Referral form → FormSubmit AJAX (same destination as the demo form); mailto fallback */
+(function(){
+  var f=document.getElementById("referForm");
+  if(!f) return;
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var d=new FormData(f);
+    var payload={
+      _subject:"Refer a shop — We Book Leads",
+      _template:"table",
+      _captcha:"false",
+      "Your name":d.get("yourName")||"",
+      "Your company":d.get("yourCompany")||"",
+      "Referred owner's name":d.get("ownerName")||"",
+      "Their company":d.get("ownerCompany")||"",
+      "Their phone":d.get("ownerPhone")||""
+    };
+    function fallback(){
+      var body=[
+        "Your name: "+payload["Your name"],
+        "Your company: "+payload["Your company"],
+        "Referred owner's name: "+payload["Referred owner's name"],
+        "Their company: "+payload["Their company"],
+        "Their phone: "+payload["Their phone"]
+      ].join("\n");
+      window.location.href="mailto:danny.c.gleason@gmail.com?subject="+encodeURIComponent("Refer a shop — We Book Leads")+"&body="+encodeURIComponent(body);
+      document.getElementById("referOk").style.display="block";
+    }
+    fetch("https://formsubmit.co/ajax/danny.c.gleason@gmail.com",{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify(payload)
+    }).then(function(r){ if(!r.ok) throw new Error("send failed");
+      document.getElementById("referOk").style.display="block"; f.reset();
+    }).catch(fallback);
+  });
+})();
+</script>
 
 </body>
 </html>
