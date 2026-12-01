@@ -70,9 +70,18 @@
   .math-row.us{background:var(--soft);}
   .math-row.us .cost{color:var(--accent);}
   .faq{border-top:1px solid var(--line);}
-  .faq div{padding:16px 0;border-bottom:1px solid var(--line);}
-  .faq strong{display:block;font-size:19px;margin-bottom:6px;}
-  .faq p{margin:0;color:var(--muted);}
+  .faq details{border-bottom:1px solid var(--line);}
+  .faq summary{
+    cursor:pointer;list-style:none;position:relative;
+    font-size:19px;font-weight:700;padding:16px 34px 16px 0;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{
+    content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);
+    font-size:26px;font-weight:400;color:var(--accent);line-height:1;
+  }
+  .faq details[open] summary::after{content:"\2013";}
+  .faq p{margin:0;padding:0 0 16px;color:var(--muted);}
   .pilot{background:var(--soft);border-radius:12px;padding:22px;margin-top:8px;}
   .pilot p{margin:0;}
   .fineprint{font-size:14px;color:var(--muted);margin-top:12px;}
@@ -267,58 +276,58 @@
   <section>
     <h2>Questions</h2>
     <div class="faq">
-      <div>
-        <strong>Who do you text?</strong>
+      <details>
+        <summary>Who do you text?</summary>
         <p>Only your existing customers. The people on the list you give us. We never buy lists and we never text strangers for you.</p>
-      </div>
-      <div>
-        <strong>Can they opt out?</strong>
+      </details>
+      <details>
+        <summary>Can they opt out?</summary>
         <p>Yes. Every first message includes an opt-out, and anyone who replies STOP is never texted again.</p>
-      </div>
-      <div>
-        <strong>What counts as a kept appointment?</strong>
+      </details>
+      <details>
+        <summary>What counts as a kept appointment?</summary>
         <p>Your tech arrived and the customer was home. If the customer isn't home, it doesn't count and you don't pay.</p>
-      </div>
-      <div>
-        <strong>What if the customer buys nothing?</strong>
+      </details>
+      <details>
+        <summary>What if the customer buys nothing?</summary>
         <p>You still pay the $85. You pay for the visit, and your tech closes the work.</p>
-      </div>
-      <div>
-        <strong>Do I need new software?</strong>
+      </details>
+      <details>
+        <summary>Do I need new software?</summary>
         <p>No. We work with the list you export and the calendar you already use.</p>
-      </div>
-      <div>
-        <strong>What if no one books?</strong>
+      </details>
+      <details>
+        <summary>What if no one books?</summary>
         <p>You pay nothing. There is no fee unless an appointment is kept.</p>
-      </div>
-      <div>
-        <strong>Who writes the texts?</strong>
+      </details>
+      <details>
+        <summary>Who writes the texts?</summary>
         <p>We draft them, you approve them. You get an email with the exact first text, the one follow-up, the offer, the send schedule, and who's on the list. Nothing sends until you reply "Approved."</p>
-      </div>
-      <div>
-        <strong>How many times will my customers hear from you?</strong>
+      </details>
+      <details>
+        <summary>How many times will my customers hear from you?</summary>
         <p>Two texts at most: one message, and one follow-up three days later if they don't reply. Texts go out 10 AM to 7 PM, never on Sundays, in your company's name. We remove anyone you serviced in the last 30 days and anyone with an open complaint or unpaid invoice.</p>
-      </div>
-      <div>
-        <strong>What do you handle, and what comes to my office?</strong>
+      </details>
+      <details>
+        <summary>What do you handle, and what comes to my office?</summary>
         <p>We handle booking: yes, no, maybe later, picking or moving a time, confirming the address, and questions your approved offer answers. Everything else goes to your office: no heat or cooling, leaks, complaints, billing, warranty, quotes, technical questions, and anyone who asks for a person. We tell the customer your office will call, send you a one-line summary, and stop replying.</p>
-      </div>
-      <div>
-        <strong>What if a customer reports a gas smell or CO alarm?</strong>
+      </details>
+      <details>
+        <summary>What if a customer reports a gas smell or CO alarm?</summary>
         <p>We tell them to leave the home and call 911 or their gas company, then alert your office right away.</p>
-      </div>
-      <div>
-        <strong>How do you confirm an appointment was kept?</strong>
+      </details>
+      <details>
+        <summary>How do you confirm an appointment was kept?</summary>
         <p>We text the customer after the visit to confirm your tech made it out. If a customer no-shows, tell us within 48 hours and it comes off your bill.</p>
-      </div>
-      <div>
-        <strong>What do I need to do to start?</strong>
+      </details>
+      <details>
+        <summary>What do I need to do to start?</summary>
         <p>Export your customer list, approve the texts, and give us the time slots you want filled. About 15 minutes.</p>
-      </div>
-      <div>
-        <strong>Can I pause or stop?</strong>
+      </details>
+      <details>
+        <summary>Can I pause or stop?</summary>
         <p>Anytime. Send one text and we pause the same day.</p>
-      </div>
+      </details>
     </div>
   </section>
 
