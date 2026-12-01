@@ -75,6 +75,22 @@
   .faq p{margin:0;color:var(--muted);}
   .pilot{background:var(--soft);border-radius:12px;padding:22px;margin-top:8px;}
   .pilot p{margin:0;}
+  .scorecard{position:relative;}
+  .sample-tag{
+    position:absolute;top:-11px;right:14px;z-index:2;
+    background:var(--ink);color:#fff;font-size:12px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;
+    padding:4px 10px;border-radius:999px;
+  }
+  .fill-line{display:inline-block;min-width:110px;border-bottom:2px solid var(--muted);}
+  .fineprint{font-size:14px;color:var(--muted);}
+  form.refer{margin-top:6px;}
+  form.refer label{display:block;font-size:16px;font-weight:700;margin:14px 0 6px;}
+  form.refer input{
+    display:block;width:100%;font:inherit;font-size:18px;color:var(--ink);
+    padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;
+  }
+  button.btn{border:none;cursor:pointer;font-family:inherit;}
   footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 10px;font-size:16px;color:var(--muted);}
   footer .fname{font-weight:800;color:var(--ink);font-size:18px;margin-bottom:6px;}
   footer a{color:var(--accent);}
@@ -164,6 +180,78 @@
     <div class="pilot">
       <p>We text 200 of your past customers at no charge. Every appointment those texts book is yours free. After that, it's $85 per appointment where your tech meets the customer.</p>
     </div>
+  </section>
+
+  <section>
+    <p class="label">Your 14-Day Scorecard</p>
+    <h2>You get a scorecard on day 14.</h2>
+    <p class="sub" style="margin-top:0;">One page. Every text, every appointment, every dollar.</p>
+    <div class="math-box scorecard" style="margin-top:26px;">
+      <span class="sample-tag">Sample report. Illustrative numbers.</span>
+      <div class="math-row">
+        <div class="what">Texts sent</div>
+        <div class="cost">200</div>
+      </div>
+      <div class="math-row">
+        <div class="what">Replies</div>
+        <div class="cost">31</div>
+      </div>
+      <div class="math-row">
+        <div class="what">Appointments booked</div>
+        <div class="cost">12</div>
+      </div>
+      <div class="math-row">
+        <div class="what">Appointments kept</div>
+        <div class="cost">10</div>
+      </div>
+      <div class="math-row">
+        <div class="what">Revenue you closed</div>
+        <div class="cost"><span class="fill-line">&nbsp;</span></div>
+      </div>
+      <div class="math-row">
+        <div class="what">Your cost for the free batch</div>
+        <div class="cost">$0</div>
+      </div>
+      <div class="math-row us">
+        <div class="what">Same results at standard pricing</div>
+        <div class="cost">$850 (10 × $85)</div>
+      </div>
+    </div>
+    <p style="margin-top:14px;">You see exactly what the list produced before you pay anything.</p>
+    <a class="btn" href="https://calendly.com/danny-c-gleason/30min">Book a demo</a>
+  </section>
+
+  <section>
+    <p class="label">Refer a Shop</p>
+    <h2>Know a contractor who'd want this?</h2>
+    <p>Refer a shop outside your service area. When they run their first batch, you get $425 in credit. That covers 5 kept appointments.</p>
+    <ol class="steps">
+      <li>
+        <strong>Send us their name and number.</strong>
+      </li>
+      <li>
+        <strong>They run their free 200-text batch.</strong>
+      </li>
+      <li>
+        <strong>$425 credit lands on your account.</strong>
+      </li>
+    </ol>
+    <p class="fineprint">Credit applies to future appointment fees. One credit per referred shop. No cap on referrals.</p>
+    <form class="refer" action="https://formsubmit.co/danny.c.gleason@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="We Book Leads — shop referral">
+      <input type="text" name="_honey" style="display:none">
+      <label for="ref-your-name">Your name</label>
+      <input id="ref-your-name" type="text" name="your_name" required>
+      <label for="ref-your-company">Your company</label>
+      <input id="ref-your-company" type="text" name="your_company" required>
+      <label for="ref-owner-name">Referred owner's name</label>
+      <input id="ref-owner-name" type="text" name="referred_owner_name" required>
+      <label for="ref-their-company">Their company</label>
+      <input id="ref-their-company" type="text" name="referred_company" required>
+      <label for="ref-their-phone">Their phone</label>
+      <input id="ref-their-phone" type="tel" name="referred_phone" required>
+      <button class="btn" type="submit">Refer a shop</button>
+    </form>
   </section>
 
   <section>
