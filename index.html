@@ -237,7 +237,7 @@
 
   <section>
     <h2>Who this fits</h2>
-    <p>Residential HVAC shops with 3–15 trucks, a comfort advisor (or an owner who runs sales calls), and 50+ unsold estimates from the past 18 months.</p>
+    <p>You run a residential HVAC shop with 3–15 trucks. You have a comfort advisor, or you run the sales calls yourself. And you have 50+ unsold estimates from the past 18 months sitting in your system.</p>
   </section>
 
   <section>
@@ -368,7 +368,7 @@
     <h2>See what your old list is worth</h2>
     <p>Book a 15-minute call. We'll look at your list size and tell you how many kept appointments a run is likely to produce.</p>
     <a class="btn" href="https://calendly.com/danny-c-gleason/30min">Book a 15-minute call</a>
-    <p class="under-btn">Questions first? Email <a href="mailto:danny.c.gleason@gmail.com">danny.c.gleason@gmail.com</a>.</p>
+    <p class="under-btn">Questions first? Email <a href="mailto:danny@webookleads.com">danny@webookleads.com</a>.</p>
   </section>
 
 </main>
@@ -376,7 +376,7 @@
 <footer>
   <div class="wrap">
     <div class="fname">We Book Leads</div>
-    <p>Email: <a href="mailto:danny.c.gleason@gmail.com">danny.c.gleason@gmail.com</a></p>
+    <p>Email: <a href="mailto:danny@webookleads.com">danny@webookleads.com</a></p>
     <p><a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a></p>
   </div>
 </footer>
@@ -411,10 +411,10 @@
         "Their company: "+payload["Their company"],
         "Their phone: "+payload["Their phone"]
       ].join("\n");
-      window.location.href="mailto:danny.c.gleason@gmail.com?subject="+encodeURIComponent("Refer a shop — We Book Leads")+"&body="+encodeURIComponent(body);
+      window.location.href="mailto:danny@webookleads.com?subject="+encodeURIComponent("Refer a shop — We Book Leads")+"&body="+encodeURIComponent(body);
       document.getElementById("referOk").style.display="block";
     }
-    fetch("https://formsubmit.co/ajax/danny.c.gleason@gmail.com",{
+    fetch("https://formsubmit.co/ajax/danny@webookleads.com",{
       method:"POST",
       headers:{"Content-Type":"application/json","Accept":"application/json"},
       body:JSON.stringify(payload)
