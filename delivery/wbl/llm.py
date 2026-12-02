@@ -171,7 +171,7 @@ def agent_turn(client, user_block: str) -> dict:
 _ESCALATE_WORDS = {
     "no_heat_or_cooling": r"\bno heat\b|\bno (?:ac|a/c|air|cooling|hot water)\b|not (?:heating|cooling)|furnace (?:is )?out",
     "leak": r"\bleak|flood|water (?:everywhere|damage)|burst",
-    "complaint": r"complain|terrible|awful|unhappy|angry|ripped off|never again|rude|worst|still broken|didn't fix",
+    "complaint": r"complain|terrible|awful|unhappy|not happy|angry|ripped off|never again|rude|worst|still broken|didn't fix",
     "billing": r"\bbill(?:ed|ing)?\b|invoice|charge[ds]?\b|refund|overcharg",
     "warranty": r"warrant",
     "quote": r"\bquote\b|estimate|how much (?:for|to|would) (?:a |the )?(?:new|replace|install)",
