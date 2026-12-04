@@ -136,8 +136,9 @@
 <main class="wrap">
 
   <section>
+    <p class="label">For residential HVAC shops</p>
     <h1>Get your unsold estimates back on your calendar.</h1>
-    <p class="sub">The first 200 texts (and all subsequent bookings) are free. After that, you pay only for kept appointments.</p>
+    <p class="sub">We text them and book them back. The first 200 texts (and all subsequent bookings) are free. After that, you pay only for kept appointments.</p>
     <p style="margin-top:14px;">No setup fee, no monthly fee, no contract.</p>
     <a class="btn" href="https://calendly.com/danny-c-gleason/30min">Get my free list valuation</a>
   </section>
@@ -259,39 +260,6 @@
     <p>You run a residential HVAC shop with 3–15 trucks. You have a comfort advisor, or you run the sales calls yourself. And you have 50+ unsold estimates from the past 18 months sitting in your system.</p>
   </section>
 
-  <section>
-    <h2>Know a contractor who'd want this?</h2>
-    <p>Refer another contractor. When they pay for their first appointment, you get a $300 credit.</p>
-    <ol class="steps">
-      <li>
-        <strong>Send us their name and number.</strong>
-      </li>
-      <li>
-        <strong>They run their free 200-text batch.</strong>
-      </li>
-      <li>
-        <strong>The $300 credit lands on your account.</strong>
-      </li>
-    </ol>
-    <p class="fineprint">Credit applies after the referred shop's first paid appointment. One credit per referred shop. No cap on referrals. Credit expires 60 days after it's issued.</p>
-    <details class="refer-details">
-      <summary class="btn">Refer a shop</summary>
-      <form class="refer-form" id="referForm">
-        <label for="yourName">Your name</label>
-        <input id="yourName" name="yourName" type="text" autocomplete="name" required>
-        <label for="yourCompany">Your company</label>
-        <input id="yourCompany" name="yourCompany" type="text" autocomplete="organization" required>
-        <label for="ownerName">Referred owner's name</label>
-        <input id="ownerName" name="ownerName" type="text" autocomplete="name" required>
-        <label for="ownerCompany">Their company</label>
-        <input id="ownerCompany" name="ownerCompany" type="text" autocomplete="organization" required>
-        <label for="ownerPhone">Their phone</label>
-        <input id="ownerPhone" name="ownerPhone" type="tel" autocomplete="tel" required>
-        <button class="btn" type="submit">Send referral</button>
-      </form>
-      <div class="form-ok" id="referOk">Thanks. Your referral is in. We'll take it from here.</div>
-    </details>
-  </section>
 
   <section>
     <h2>Questions</h2>
@@ -361,7 +329,7 @@
 
   <section>
     <h2>See what your old list is worth</h2>
-    <p>Book a 15-minute call. On the call we size the value of your list and give you the estimated value of our 200-text, free pilot.</p>
+    <p>Get your free list valuation. On the call we size the value of your list and give you the estimated value of our 200-text, free pilot.</p>
     <a class="btn" href="https://calendly.com/danny-c-gleason/30min">Get my free list valuation</a>
     <p class="under-btn">Questions first? Email <a href="mailto:danny@webookleads.com">danny@webookleads.com</a>.</p>
   </section>
@@ -381,45 +349,6 @@
   <a href="https://calendly.com/danny-c-gleason/30min">Get my free list valuation</a>
 </div>
 
-<script>
-/* Referral form → FormSubmit AJAX (same destination as the demo form); mailto fallback */
-(function(){
-  var f=document.getElementById("referForm");
-  if(!f) return;
-  f.addEventListener("submit",function(e){
-    e.preventDefault();
-    var d=new FormData(f);
-    var payload={
-      _subject:"Refer a shop — We Book Leads",
-      _template:"table",
-      _captcha:"false",
-      "Your name":d.get("yourName")||"",
-      "Your company":d.get("yourCompany")||"",
-      "Referred owner's name":d.get("ownerName")||"",
-      "Their company":d.get("ownerCompany")||"",
-      "Their phone":d.get("ownerPhone")||""
-    };
-    function fallback(){
-      var body=[
-        "Your name: "+payload["Your name"],
-        "Your company: "+payload["Your company"],
-        "Referred owner's name: "+payload["Referred owner's name"],
-        "Their company: "+payload["Their company"],
-        "Their phone: "+payload["Their phone"]
-      ].join("\n");
-      window.location.href="mailto:danny@webookleads.com?subject="+encodeURIComponent("Refer a shop — We Book Leads")+"&body="+encodeURIComponent(body);
-      document.getElementById("referOk").style.display="block";
-    }
-    fetch("https://formsubmit.co/ajax/danny@webookleads.com",{
-      method:"POST",
-      headers:{"Content-Type":"application/json","Accept":"application/json"},
-      body:JSON.stringify(payload)
-    }).then(function(r){ if(!r.ok) throw new Error("send failed");
-      document.getElementById("referOk").style.display="block"; f.reset();
-    }).catch(fallback);
-  });
-})();
-</script>
 
 </body>
 </html>
